@@ -19,7 +19,7 @@ QUERIES = [
 MIN_LIKES = 20
 
 def fetch_posts(query):
-    params = urllib.parse.urlencode({"q": query, "sort": "top", "limit": 25})
+    params = urllib.parse.urlencode({"q": query, "sort": "latest", "limit": 25})
     url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?{params}"
     req = urllib.request.Request(url, headers={"User-Agent": "AIRadar/1.0"})
     with urllib.request.urlopen(req, timeout=15) as resp:
