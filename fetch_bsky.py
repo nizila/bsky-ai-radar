@@ -8,11 +8,15 @@ from xml.sax.saxutils import escape
 QUERIES = [
     "free API AI",
     "free credits LLM",
-    "AI video generator",
+    "free trial AI no credit card",
+    "AI video generator free",
+    "Kling OR Veo OR Sora OR Runway OR Hailuo OR Seedance",
+    "Flux OR Midjourney OR Ideogram OR ComfyUI free",
     "open source LLM github",
+    "new year OR holiday AI deal free",
     "Claude OR DeepSeek OR Gemini OR OpenAI",
 ]
-MIN_LIKES = 30
+MIN_LIKES = 20
 
 def fetch_posts(query):
     params = urllib.parse.urlencode({"q": query, "sort": "top", "limit": 25})
