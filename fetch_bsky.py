@@ -1,29 +1,58 @@
 import json
+import os
+import re
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
-QUERIES = [
-    "free API AI",
-    "free credits LLM",
-    "free trial AI no credit card",
-    "AI video generator free",
-    "Kling OR Veo OR Sora OR Runway OR Hailuo OR Seedance",
-    "Flux OR Midjourney OR Ideogram OR ComfyUI free",
-    "open source LLM github",
-    "new year OR holiday AI deal free",
-    "Claude OR DeepSeek OR Gemini OR OpenAI",
+# اکانت‌های فعال و معتبر هوش مصنوعی، ابزارهای رایگان، ویدیوسازها و متن‌باز در Bluesky
+AI_HANDLES = [
+    "simonwillison.net",
+    "huggingface.co",
+    "ollama.com",
+    "replicate.com",
+    "runwayml.bsky.social",
+    "stabilityai.bsky.social",
+    "mistralai.bsky.social",
+    "anthropic.com",
+    "openai.com",
+    "deepmind.bsky.social",
+    "perplexity.ai",
+    "cursor.com",
+    "vercel.com",
+    "github.com",
+    "producthunt.com",
+    "techcrunch.com",
+    "theverge.com",
+    "arstechnica.com",
+    "404media.co",
+    "bensbites.bsky.social",
 ]
-MIN_LIKES = 20
 
-def fetch_posts(query):
-    params = urllib.parse.urlencode({"q": query, "sort": "latest", "limit": 25})
-    url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?{params}"
-    req = urllib.request.Request(url, headers={"User-Agent": "AIRadar/1.0"})
+AI_FILTER = re.compile(
+    r"\b(ai|llm|gpt|claude|gemini|deepseek|qwen|llama|mistral|sora|veo|kling|runway|flux|"
+    r"midjourney|comfyui|video|image|open[- ]?source|github|mcp|agent|free|trial|credits?|api|model|release|launch)\b",
+    re.I,
+)
+MIN_LIKES = 5
+MAX_AGE_HOURS = 48
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json",
+}
+
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers=headers or HEADERS)
     with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8")).get("posts", [])
+        return json.loads(resp.read().decode("utf-8"))
+
+def post_json(url, payload):
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers={**HEADERS, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 def extract_image(embed):
     if not isinstance(embed, dict):
@@ -42,34 +71,77 @@ def parse_iso(dt_str):
     except Exception:
         return datetime.now(timezone.utc)
 
-def main():
-    seen = {}
-    for q in QUERIES:
+def fetch_author_posts(handle):
+    params = urllib.parse.urlencode({"actor": handle, "limit": 15, "filter": "posts_no_replies"})
+    url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?{params}"
+    data = get_json(url)
+    return [entry.get("post") for entry in data.get("feed", []) if isinstance(entry.get("post"), dict)]
+
+def fetch_search_with_auth():
+    handle = os.environ.get("BSKY_HANDLE", "").strip()
+    password = os.environ.get("BSKY_APP_PASSWORD", "").strip()
+    if not handle or not password:
+        return []
+    session = post_json("https://bsky.social/xrpc/com.atproto.server.createSession", {"identifier": handle, "password": password})
+    token = session.get("accessJwt", "")
+    if not token:
+        return []
+    auth_headers = {**HEADERS, "Authorization": f"Bearer {token}"}
+    queries = [
+        "free API AI",
+        "free credits LLM",
+        "AI video generator free",
+        "Kling OR Veo OR Sora OR Runway OR Flux",
+        "open source LLM github",
+    ]
+    posts = []
+    for q in queries:
         try:
-            for p in fetch_posts(q):
-                uri = p.get("uri", "")
-                if not uri or uri in seen:
-                    continue
-                likes = int(p.get("likeCount") or 0)
-                if likes < MIN_LIKES:
-                    continue
-                rec = p.get("record") or {}
-                text = (rec.get("text") or "").strip()
-                if len(text) < 40:
-                    continue
-                handle = (p.get("author") or {}).get("handle") or "user"
-                rkey = uri.split("/")[-1]
-                seen[uri] = {
-                    "user": handle,
-                    "text": text,
-                    "likes": likes,
-                    "rts": int(p.get("repostCount") or 0),
-                    "link": f"https://bsky.app/profile/{handle}/post/{rkey}",
-                    "pub_date": parse_iso(rec.get("createdAt", "")),
-                    "image": extract_image(p.get("embed")),
-                }
+            params = urllib.parse.urlencode({"q": q, "sort": "latest", "limit": 20})
+            data = get_json(f"https://bsky.social/xrpc/app.bsky.feed.searchPosts?{params}", headers=auth_headers)
+            posts.extend(data.get("posts", []))
         except Exception as e:
-            print(f"Query failed ({q}): {e}")
+            print(f"Auth search failed ({q}): {e}")
+    return posts
+
+def main():
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
+    raw_posts = []
+
+    for handle in AI_HANDLES:
+        try:
+            raw_posts.extend(fetch_author_posts(handle))
+        except Exception as e:
+            print(f"Author fetch failed ({handle}): {e}")
+
+    raw_posts.extend(fetch_search_with_auth())
+
+    seen = {}
+    for p in raw_posts:
+        uri = p.get("uri", "")
+        if not uri or uri in seen:
+            continue
+        likes = int(p.get("likeCount") or 0)
+        if likes < MIN_LIKES:
+            continue
+        rec = p.get("record") or {}
+        text = (rec.get("text") or "").strip()
+        if len(text) < 40 or not AI_FILTER.search(text):
+            continue
+        pub_date = parse_iso(rec.get("createdAt", ""))
+        if pub_date < cutoff:
+            continue
+        author_handle = (p.get("author") or {}).get("handle") or "user"
+        rkey = uri.split("/")[-1]
+        seen[uri] = {
+            "user": author_handle,
+            "text": text,
+            "likes": likes,
+            "rts": int(p.get("repostCount") or 0),
+            "link": f"https://bsky.app/profile/{author_handle}/post/{rkey}",
+            "pub_date": pub_date,
+            "image": extract_image(p.get("embed")),
+        }
 
     items = sorted(seen.values(), key=lambda x: x["pub_date"], reverse=True)[:40]
     rss_items = []
