@@ -4,96 +4,158 @@
     <title>Bluesky AI Viral Radar</title>
     <link>https://bsky.app</link>
     <description>Viral AI news, free APIs, video tools and open source from Bluesky</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:14:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:04:49 +0000</lastBuildDate>
     <item>
-      <title>@theverge.com: Rumors are swirling that Anthropic’s models can break foundational encryption tech. The truth may be less threatening. www.theverge.com/ai-a</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n3ktzi2w352u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3ktzi2w352u</guid>
-      <pubDate>Mon, 30 Nov 2026 23:09:00 +0000</pubDate>
-      <description>Rumors are swirling that Anthropic’s models can break foundational encryption tech. The truth may be less threatening. www.theverge.com/ai-artificia...
+      <title>@simonwillison.net: I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q</guid>
+      <pubDate>Wed, 02 Dec 2026 00:19:08 +0000</pubDate>
+      <description>I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...
 
-❤️ 37 likes · 🔁 12 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreig6u3kpz6hgv5ukju3cpqn5ljawhd3zybojhiyd5z64l55jemnx34" medium="image" />
+❤️ 17 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreifnsmir7cjnq7bmi75j3s66nmigs2kv2iuci3zba7dxwpdo5ytb3y" medium="image" />
     </item>
     <item>
-      <title>@arstechnica.com: The ChatGPT maker filed a lawsuit in a California court on Friday, striking back after the iPhone maker accused the AI lab of stealing top-s</title>
-      <link>https://bsky.app/profile/arstechnica.com/post/3n3kp5uemas22</link>
-      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3kp5uemas22</guid>
-      <pubDate>Mon, 30 Nov 2026 21:42:00 +0000</pubDate>
-      <description>The ChatGPT maker filed a lawsuit in a California court on Friday, striking back after the iPhone maker accused the AI lab of stealing top-secret information this summer.
+      <title>@techcrunch.com: You can now use Claude by talking to your Apple Watch</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3nfjvk7b62r</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3nfjvk7b62r</guid>
+      <pubDate>Tue, 01 Dec 2026 23:27:46 +0000</pubDate>
+      <description>You can now use Claude by talking to your Apple Watch
 
-❤️ 28 likes · 🔁 6 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreiakmq2g2xbohqsfv666zy2r74tmd4he6l3fcqoevnyg3y6emcwg3u" medium="image" />
+❤️ 15 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreihmcrbzbt2qswovayobokq3lejwmjrsaagoiud2dgf33pledttx3u" medium="image" />
     </item>
     <item>
-      <title>@techcrunch.com: OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3ko2oaxl62o</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3ko2oaxl62o</guid>
-      <pubDate>Mon, 30 Nov 2026 21:22:19 +0000</pubDate>
-      <description>OpenAI echoes Anthropic’s call to pace AI, minus the details
+      <title>@theverge.com: The update reverses a policy that required you to turn off your search history to block AI training. www.theverge.com/tech/1048416...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3nblfyssn2x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3nblfyssn2x</guid>
+      <pubDate>Tue, 01 Dec 2026 22:17:01 +0000</pubDate>
+      <description>The update reverses a policy that required you to turn off your search history to block AI training. www.theverge.com/tech/1048416...
 
-❤️ 15 likes · 🔁 0 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreigup3zrw55witdqrzcgmkkxcryimfb2pstlqts4npdw72ibc6irte" medium="image" />
+❤️ 31 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreicfc7cnf4rgb6bimuzr3bu7xluaug2l7ian3s6svvsnjex3c5iwaa" medium="image" />
     </item>
     <item>
-      <title>@theverge.com: A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ www.theverge.com/ai-artificia...</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n3klg4arfv2x</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3klg4arfv2x</guid>
-      <pubDate>Mon, 30 Nov 2026 20:35:00 +0000</pubDate>
-      <description>A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ www.theverge.com/ai-artificia...
+      <title>@techcrunch.com: SpaceX is planning to launch $19 billion of chips into space every year</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3n73zydx72b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3n73zydx72b</guid>
+      <pubDate>Tue, 01 Dec 2026 21:32:38 +0000</pubDate>
+      <description>SpaceX is planning to launch $19 billion of chips into space every year
 
-❤️ 33 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreihvuxk6aemifntrbi5y2b5a72gbs44quwzxxcsel4fenrbpvazgzu" medium="image" />
+❤️ 10 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifzxvflfuzgdjxx5gw656s46liarji6zokaclkczbtucizlwomzqq" medium="image" />
     </item>
     <item>
-      <title>@techcrunch.com: OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3kk47vpih2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3kk47vpih2q</guid>
-      <pubDate>Mon, 30 Nov 2026 20:11:37 +0000</pubDate>
-      <description>OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.
+      <title>@techcrunch.com: Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3n6ludetl2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3n6ludetl2b</guid>
+      <pubDate>Tue, 01 Dec 2026 21:23:36 +0000</pubDate>
+      <description>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder
 
-❤️ 10 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreihdigesj7n75cfyj2apf3mxafhyvmjrokmp7a5m3nszmvz3xhvmui" medium="image" />
+❤️ 29 likes · 🔁 14 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifvktkhsvwm6hufonmxfj5wtlx3tyxqnhifylidvaqn6riajrevcu" medium="image" />
     </item>
     <item>
-      <title>@theverge.com: OpenAI claims Apple employees are caught in a Hotel California-style trap.﻿ www.theverge.com/ai-artificia...</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n3kh7yoopj2j</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3kh7yoopj2j</guid>
-      <pubDate>Mon, 30 Nov 2026 19:20:00 +0000</pubDate>
-      <description>OpenAI claims Apple employees are caught in a Hotel California-style trap.﻿ www.theverge.com/ai-artificia...
+      <title>@theverge.com: Rumors that Anthropic had broken 2048-bit RSA sent the AI world into a tailspin, but the real implications are murkier. www.theverge.com/ai-</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3n5x6r4yc2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3n5x6r4yc2v</guid>
+      <pubDate>Tue, 01 Dec 2026 21:12:00 +0000</pubDate>
+      <description>Rumors that Anthropic had broken 2048-bit RSA sent the AI world into a tailspin, but the real implications are murkier. www.theverge.com/ai-artificia...
 
-❤️ 16 likes · 🔁 3 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreibqucqaxlcuhutftymhpi5dndtm72tl64eymut4dxtxyhqq444bge" medium="image" />
+❤️ 26 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreicjdy7m3ddtsxn2usxib3zeo5hy6ham2mn6ihnxfawezdwaoxt5aa" medium="image" />
     </item>
     <item>
-      <title>@techcrunch.com: UK says cyberattack on welfare department was ‘AI-enabled’</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3kb6mdlrz2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3kb6mdlrz2i</guid>
-      <pubDate>Mon, 30 Nov 2026 17:31:53 +0000</pubDate>
-      <description>UK says cyberattack on welfare department was ‘AI-enabled’
+      <title>@techcrunch.com: There’s a lot of open-source robotics data all of a sudden</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3n4vhxmxl2e</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3n4vhxmxl2e</guid>
+      <pubDate>Tue, 01 Dec 2026 20:53:11 +0000</pubDate>
+      <description>There’s a lot of open-source robotics data all of a sudden
 
-❤️ 11 likes · 🔁 7 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreiccy5g52wqhcgfx3evrvrq727u6rvenrfm4j7y3rdpfsjgf4y4r6m" medium="image" />
+❤️ 14 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreiao7qnepocj4ppqdnycn72nuamn52imj6lskjw5hilysq3itjbbmm" medium="image" />
     </item>
     <item>
-      <title>@techcrunch.com: New AI-driven chemistry discovery points the way to ‘alien science’</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3k7omhwwu2u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3k7omhwwu2u</guid>
-      <pubDate>Mon, 30 Nov 2026 17:05:03 +0000</pubDate>
-      <description>New AI-driven chemistry discovery points the way to ‘alien science’
+      <title>@theverge.com: A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ www.theverge.com/tech/1048</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3n4mbd5bd2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3n4mbd5bd2q</guid>
+      <pubDate>Tue, 01 Dec 2026 20:48:00 +0000</pubDate>
+      <description>A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ www.theverge.com/tech/1048395...
 
-❤️ 5 likes · 🔁 4 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifypxpmxiuruzuqejuuxwka62jgjfh3j774tmvo7tqbmqkgsceh3a" medium="image" />
+❤️ 32 likes · 🔁 9 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreig3l3ki25narlw3n7ps7x53zbhyqnbpocu6il5o3lxp2lvs2wpnma" medium="image" />
     </item>
     <item>
-      <title>@techcrunch.com: Google backtracks on controversial AI training policy</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3k6omcoul25</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3k6omcoul25</guid>
-      <pubDate>Mon, 30 Nov 2026 16:47:09 +0000</pubDate>
-      <description>Google backtracks on controversial AI training policy
+      <title>@theverge.com: The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ www.theverge.com/tech/1048365...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3n35rpwh226</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3n35rpwh226</guid>
+      <pubDate>Tue, 01 Dec 2026 20:22:00 +0000</pubDate>
+      <description>The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ www.theverge.com/tech/1048365...
 
-❤️ 16 likes · 🔁 4 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreia5bgrjko76sna644szaroer6dy2et3e7mwnhj5xsytwpf5cdl7bq" medium="image" />
+❤️ 7 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiggea576crzyjdk66gz4q7ixqb6lpjwh3fi5of5sttgelw427lesu" medium="image" />
+    </item>
+    <item>
+      <title>@arstechnica.com: China announced its plan to restrict robotics exports just two weeks after the Trump administration moved to crack down on the country’s acc</title>
+      <link>https://bsky.app/profile/arstechnica.com/post/3n3mzei4xzk2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3mzei4xzk2p</guid>
+      <pubDate>Tue, 01 Dec 2026 19:49:59 +0000</pubDate>
+      <description>China announced its plan to restrict robotics exports just two weeks after the Trump administration moved to crack down on the country’s access to advanced AI chip technology housed in foreign data centers.
+
+❤️ 37 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreibjk6w6oermmt77cmp4fwfxvy2m6mnualcnznvfet3ewibj5hjiwq" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3mwnri4jw26</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3mwnri4jw26</guid>
+      <pubDate>Tue, 01 Dec 2026 19:01:30 +0000</pubDate>
+      <description>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+
+❤️ 9 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreig72lohaccelqu43k353v3sjlsfvqtbcwrphrnj5jh4ypa3h2fgwm" medium="image" />
+    </item>
+    <item>
+      <title>@miasato.bsky.social: New: On the eve of a lockout, MLB is running pro-salary cap ads, including one featuring a content creator. An influencer disclosed this mor</title>
+      <link>https://bsky.app/profile/miasato.bsky.social/post/3n3mwmxx4dc2j</link>
+      <guid isPermaLink="true">https://bsky.app/profile/miasato.bsky.social/post/3n3mwmxx4dc2j</guid>
+      <pubDate>Tue, 01 Dec 2026 19:01:03 +0000</pubDate>
+      <description>New: On the eve of a lockout, MLB is running pro-salary cap ads, including one featuring a content creator. An influencer disclosed this morning that he had agreed to let MLB use his video for the ad but was not paid for it.
+
+Gift link: www.theverge.com/report/10482...
+
+❤️ 39 likes · 🔁 17 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fctau3eedws5cdrvnv4k6n2q/bafkreihsaes4djsw5ia6vxmn2t6yg5cwr6jjsmg4ijmqfhlupxo7xc2az4" medium="image" />
+    </item>
+    <item>
+      <title>@arstechnica.com: With Microsoft, Google, OpenAI, and Anthropic already offering agent-powered productivity tools, Amazon will have to prove that it can make </title>
+      <link>https://bsky.app/profile/arstechnica.com/post/3n3mucuzbek2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3mucuzbek2c</guid>
+      <pubDate>Tue, 01 Dec 2026 18:19:37 +0000</pubDate>
+      <description>With Microsoft, Google, OpenAI, and Anthropic already offering agent-powered productivity tools, Amazon will have to prove that it can make better use of AI to stand out in this increasingly crowded field.
+
+❤️ 15 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreiclvqyq57nal5hvutspwqpl2ck7m3aj25wtx5ubpfoogh5t3am3km" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3mshub5y42i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3mshub5y42i</guid>
+      <pubDate>Tue, 01 Dec 2026 17:46:36 +0000</pubDate>
+      <description>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’
+
+❤️ 8 likes · 🔁 0 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifexdh7cfcu5jihzesvj525rjloagyxg3jfj5qn2wllkdnyqpkns4" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3mqx343wr2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3mqx343wr2q</guid>
+      <pubDate>Tue, 01 Dec 2026 17:19:19 +0000</pubDate>
+      <description>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court
+
+❤️ 8 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreiea2vab7igmjuprk5reslhapczk5teih6ti5ltfykl7tgfycj725u" medium="image" />
     </item>
     <item>
       <title>@404media.co: A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 jailbroken?</title>
@@ -102,18 +164,8 @@
       <pubDate>Mon, 30 Nov 2026 16:15:31 +0000</pubDate>
       <description>A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 jailbroken?
 
-❤️ 37 likes · 🔁 9 reposts</description>
+❤️ 40 likes · 🔁 9 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreifhstrm7kncx757cp5vq4wfxkhbp3akvf6g3nclk7qegpqpkoxbvq" medium="image" />
-    </item>
-    <item>
-      <title>@techcrunch.com: Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3k4utc5q22t</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3k4utc5q22t</guid>
-      <pubDate>Mon, 30 Nov 2026 16:14:50 +0000</pubDate>
-      <description>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier
-
-❤️ 13 likes · 🔁 0 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreidn73jibmm4me2dw7laquaqup2o3zyjegijmhycbcyxfi26wm74hm" medium="image" />
     </item>
     <item>
       <title>@404media.co: no AI slop here just typing into notes about 404 Media’s 25% off annual subscription for cyber monday! support independent, journalist found</title>
@@ -124,7 +176,7 @@
 
 support our work here: www.404media.co/cyber-monday...
 
-❤️ 99 likes · 🔁 30 reposts</description>
+❤️ 108 likes · 🔁 32 reposts</description>
     </item>
     <item>
       <title>@404media.co: We have exposed the Palantir tool ICE is using; found where Facebook's AI slop comes from; gone deep on how deepfakes and spoken to develope</title>
@@ -135,7 +187,7 @@ support our work here: www.404media.co/cyber-monday...
 
 404 Media is an independent, journalist-founded company. Support us and get 25% off our annual subscription now:
 
-❤️ 296 likes · 🔁 122 reposts</description>
+❤️ 313 likes · 🔁 127 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreif6jdtjwm52si5z743orbhiexn54tvm5ehezzltl7b4ri3jvm33xa" medium="image" />
     </item>
     <item>
@@ -146,29 +198,8 @@ support our work here: www.404media.co/cyber-monday...
       <description>The original author of AI hacking framework ARTEX may have taken the tool down. But 404 Media spoke to multiple people who are distributing it for anyone to download.
 www.404media.co/the-code-is-...
 
-❤️ 397 likes · 🔁 106 reposts</description>
+❤️ 400 likes · 🔁 108 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreihzt7iojbdhmgk7ednlfq3igxtttk55ckdnvu64bzrazed7h2iqse" medium="image" />
-    </item>
-    <item>
-      <title>@404media.co: The Google patent comes on the heels of a Microsoft patent that describes a system that alters spoken words (and the person’s lips) in live </title>
-      <link>https://bsky.app/profile/404media.co/post/3n3io2pizqw2t</link>
-      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3io2pizqw2t</guid>
-      <pubDate>Mon, 30 Nov 2026 02:17:01 +0000</pubDate>
-      <description>The Google patent comes on the heels of a Microsoft patent that describes a system that alters spoken words (and the person’s lips) in live video, thereby distorting reality. 
-www.404media.co/google-wants...
-
-❤️ 110 likes · 🔁 44 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiaysjx4zuhrbpf2lb5fphjjpx23v65644jegvddk2naxapljjckzi" medium="image" />
-    </item>
-    <item>
-      <title>@simonwillison.net: I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts simonwilli</title>
-      <link>https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n</link>
-      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n</guid>
-      <pubDate>Mon, 30 Nov 2026 00:36:17 +0000</pubDate>
-      <description>I was on Lenny's podcast! Here's the video + links to different sections, it's also available wherever else you get your podcasts simonwillison.net/2026/Nov/29/...
-
-❤️ 81 likes · 🔁 6 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreib2accgjr2lanvxflsdpvujpfdcwgavrmzhf3nqoekhiaep465xv4" medium="image" />
     </item>
   </channel>
 </rss>
