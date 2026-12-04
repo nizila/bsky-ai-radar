@@ -4,7 +4,115 @@
     <title>Bluesky AI Viral Radar</title>
     <link>https://bsky.app</link>
     <description>Viral AI news, free APIs, video tools and open source from Bluesky</description>
-    <lastBuildDate>Thu, 03 Dec 2026 05:43:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:26:00 +0000</lastBuildDate>
+    <item>
+      <title>@simonwillison.net: Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-t</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o</guid>
+      <pubDate>Fri, 04 Dec 2026 00:49:49 +0000</pubDate>
+      <description>Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables
+
+It starts with "uvx --pre datasette sightings.db --create --root" - no install needed simonwillison.net/2026/Dec/3/c...
+
+❤️ 17 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiaiz6e525mpq6wlfylwu5xlymfe3atwqpfccccobstfuje2x6on64" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: Maybe his leather jacket was doing the thinking all along. www.theverge.com/ai-artificia...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3sfy4lps52p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3sfy4lps52p</guid>
+      <pubDate>Thu, 03 Dec 2026 23:19:00 +0000</pubDate>
+      <description>Maybe his leather jacket was doing the thinking all along. www.theverge.com/ai-artificia...
+
+❤️ 58 likes · 🔁 9 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreicyax7wlrsg2vcdeqx7latk5mwebhbqxgua3rajwnjdkro3npw4sa" medium="image" />
+    </item>
+    <item>
+      <title>@lopatto.bsky.social: wrote about this morning's spectacle www.theverge.com/ai-artificia...</title>
+      <link>https://bsky.app/profile/lopatto.bsky.social/post/3n3sfseqcpc2a</link>
+      <guid isPermaLink="true">https://bsky.app/profile/lopatto.bsky.social/post/3n3sfseqcpc2a</guid>
+      <pubDate>Thu, 03 Dec 2026 23:15:49 +0000</pubDate>
+      <description>wrote about this morning's spectacle www.theverge.com/ai-artificia...
+
+❤️ 358 likes · 🔁 69 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j3tpb4iabrq3ukfaui6eymwf/bafkreicoh65ibptsqw72oyebo66ygqumc4gms3tqck76lecgsnnxb7aism" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: There is newfound urgency to switching to post-quantum cryptography. www.theverge.com/ai-artificia...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3sf5cbtxi2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3sf5cbtxi2h</guid>
+      <pubDate>Thu, 03 Dec 2026 23:04:00 +0000</pubDate>
+      <description>There is newfound urgency to switching to post-quantum cryptography. www.theverge.com/ai-artificia...
+
+❤️ 17 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreibdosgu2lcnq26q2cxw5iw3su3tq4mzsnsivwxpzlhmq4fqvf3rmu" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: Congress just spent hours grilling the Nvidia CEO about his affairs and concerns about AI chip smuggling.﻿ www.theverge.com/tech/1049951...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3sborhjjh25</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3sborhjjh25</guid>
+      <pubDate>Thu, 03 Dec 2026 22:02:11 +0000</pubDate>
+      <description>Congress just spent hours grilling the Nvidia CEO about his affairs and concerns about AI chip smuggling.﻿ www.theverge.com/tech/1049951...
+
+❤️ 25 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiadaij5vpuoe5vypcw6zjsmpttakpgof4dtlavw3n4m6pl2sne6hu" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: The complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies. www.theverge.com/ai-arti</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3s4jxeobu2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3s4jxeobu2z</guid>
+      <pubDate>Thu, 03 Dec 2026 20:30:02 +0000</pubDate>
+      <description>The complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies. www.theverge.com/ai-artificia...
+
+❤️ 36 likes · 🔁 8 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiam6f5gtbu5u7gbcccr2mu4vqbi6jv6ke6sxo36gzouyzurgtqexa" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: Both console variants will “release” on December 18th, and you should grab one before they disappear. www.theverge.com/gadgets/1049...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3s3wajdpd2f</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3s3wajdpd2f</guid>
+      <pubDate>Thu, 03 Dec 2026 20:19:00 +0000</pubDate>
+      <description>Both console variants will “release” on December 18th, and you should grab one before they disappear. www.theverge.com/gadgets/1049...
+
+❤️ 20 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreibu2o7vfgcpzmjjlfawfe7yeem7br2oac2vr3jvh5v7ro4dar4xry" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: The most important indicator in AI hasn’t turned red yet</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3s2wegp2a2i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3s2wegp2a2i</guid>
+      <pubDate>Thu, 03 Dec 2026 20:01:12 +0000</pubDate>
+      <description>The most important indicator in AI hasn’t turned red yet
+
+❤️ 7 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifztb7m4ooghucgtsgsxbi46rfcs6akxwb7tguprwvegsycuwwcza" medium="image" />
+    </item>
+    <item>
+      <title>@miasato.bsky.social: Watching an AI agent try to buy something is a bit like watching a baby do things. It lingers on pop-ups. It asks for 2FA codes, then phone </title>
+      <link>https://bsky.app/profile/miasato.bsky.social/post/3n3rypkoybk2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/miasato.bsky.social/post/3n3rypkoybk2g</guid>
+      <pubDate>Thu, 03 Dec 2026 19:21:36 +0000</pubDate>
+      <description>Watching an AI agent try to buy something is a bit like watching a baby do things. It lingers on pop-ups. It asks for 2FA codes, then phone numbers. When Muse requires a human, it displays an alert: "Needs you."
+
+I tried to get AI to shop for me. It failed, badly.
+
+www.theverge.com/report/10496...
+
+❤️ 70 likes · 🔁 13 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fctau3eedws5cdrvnv4k6n2q/bafkreicpx5d4jle5nyuap665tmqqa4diwgqogq35fsfb5e4px6lc35vsxe" medium="image" />
+    </item>
+    <item>
+      <title>@404media.co: From scoops on technology ICE is using to Meta's AI slop era, we wouldn't be able to do what we do without your support. </title>
+      <link>https://bsky.app/profile/404media.co/post/3n3rktkikz22n</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3rktkikz22n</guid>
+      <pubDate>Thu, 03 Dec 2026 15:13:18 +0000</pubDate>
+      <description>From scoops on technology ICE is using to Meta's AI slop era, we wouldn't be able to do what we do without your support. 
+
+We are a journalist-founded media company. To celebrate cyberhackers and cyberbreaches, you can get 25% off an annual 404 Media subscription for a very limited time.
+
+❤️ 56 likes · 🔁 19 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreif6jdtjwm52si5z743orbhiexn54tvm5ehezzltl7b4ri3jvm33xa" medium="image" />
+    </item>
     <item>
       <title>@simonwillison.net: Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automaticall</title>
       <link>https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</link>
@@ -12,48 +120,8 @@
       <pubDate>Thu, 03 Dec 2026 00:26:51 +0000</pubDate>
       <description>Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV...
 
-❤️ 14 likes · 🔁 2 reposts</description>
+❤️ 30 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreieohuyipxvenpgyjwyc7kx4r5w3a2zc7dgbkozwmn3awqgo5warry" medium="image" />
-    </item>
-    <item>
-      <title>@techcrunch.com: Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3pn5c737r2o</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3pn5c737r2o</guid>
-      <pubDate>Wed, 02 Dec 2026 20:49:12 +0000</pubDate>
-      <description>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
-
-❤️ 39 likes · 🔁 7 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreiaidfupgndmskcf6hmwnw4qmvmphpdulkc64vblikry6tzr3eitc4" medium="image" />
-    </item>
-    <item>
-      <title>@techcrunch.com: Perplexity caught an autonomous AI hacker trying to steal tokens</title>
-      <link>https://bsky.app/profile/techcrunch.com/post/3n3piugalow2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3piugalow2q</guid>
-      <pubDate>Wed, 02 Dec 2026 19:32:40 +0000</pubDate>
-      <description>Perplexity caught an autonomous AI hacker trying to steal tokens
-
-❤️ 12 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifla444jhrqagoihz7untve5t24yxv4awe66x2wxmkfk2nj4do6wu" medium="image" />
-    </item>
-    <item>
-      <title>@arstechnica.com: While Isar has yet to cite any specific ambitions beyond the big rocket's launch, it marks what is perhaps the boldest project yet to be und</title>
-      <link>https://bsky.app/profile/arstechnica.com/post/3n3pikubd3k2a</link>
-      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3pikubd3k2a</guid>
-      <pubDate>Wed, 02 Dec 2026 19:27:19 +0000</pubDate>
-      <description>While Isar has yet to cite any specific ambitions beyond the big rocket's launch, it marks what is perhaps the boldest project yet to be undertaken by a European space company.
-
-❤️ 27 likes · 🔁 8 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreiadqqwtzicqmqr7g6vd7rxdfgn7qacdubvtgws4lv7bsw6ujhbdoi" medium="image" />
-    </item>
-    <item>
-      <title>@theverge.com: A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. www.theverge.com/tech/1048</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n3pi42bvw62h</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3pi42bvw62h</guid>
-      <pubDate>Wed, 02 Dec 2026 19:19:00 +0000</pubDate>
-      <description>A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. www.theverge.com/tech/1048977...
-
-❤️ 12 likes · 🔁 3 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreifudqnjj3mfyqnwmufmxwfvy7t66j4ys2hox25nvqkorko2pigkmq" medium="image" />
     </item>
     <item>
       <title>@404media.co: Apple is about to launch two new Watch features that could dramatically alter peoples’ perception of Apple as a privacy-forward company. @jo</title>
@@ -64,7 +132,7 @@
 
 Read now: www.404media.co/apple-watch-...
 
-❤️ 260 likes · 🔁 145 reposts</description>
+❤️ 373 likes · 🔁 195 reposts</description>
     </item>
     <item>
       <title>@404media.co: The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.</title>
@@ -73,7 +141,7 @@ Read now: www.404media.co/apple-watch-...
       <pubDate>Wed, 02 Dec 2026 16:15:22 +0000</pubDate>
       <description>The Apple Watch is listening; a look at peoples’ most valuable datasets; and AI cryptography womp womp.
 
-❤️ 101 likes · 🔁 44 reposts</description>
+❤️ 112 likes · 🔁 49 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreidp6shscauvew2znu7m77t74k3mfaz2m63kzmdno3aerylhm3cewy" medium="image" />
     </item>
     <item>
@@ -85,47 +153,7 @@ Read now: www.404media.co/apple-watch-...
 
 Watch more now: www.youtube.com/watch?v=XvXP...
 
-❤️ 485 likes · 🔁 151 reposts</description>
-    </item>
-    <item>
-      <title>@404media.co: With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an App</title>
-      <link>https://bsky.app/profile/404media.co/post/3n3oxxyhtsv2e</link>
-      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3oxxyhtsv2e</guid>
-      <pubDate>Wed, 02 Dec 2026 14:30:25 +0000</pubDate>
-      <description>With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.
-
-❤️ 221 likes · 🔁 108 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreidmrleyg5dhwihh4p44updthirclrs4742y3otfdwp6i47s5adm5y" medium="image" />
-    </item>
-    <item>
-      <title>@404media.co: NEW: With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing a</title>
-      <link>https://bsky.app/profile/404media.co/post/3n3oxix3qjc2g</link>
-      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3oxix3qjc2g</guid>
-      <pubDate>Wed, 02 Dec 2026 14:22:01 +0000</pubDate>
-      <description>NEW: With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch.
-
-❤️ 447 likes · 🔁 221 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreidxbdrycnbklg45sojznb6iuu3jvsj5gugbr2kh6yikdnbkrnswwi" medium="image" />
-    </item>
-    <item>
-      <title>@josephcox.bsky.social: New: the new Apple Watch constantly listens to people around you and generates AI summaries. In my tests, it picked up chats I wasn't even a</title>
-      <link>https://bsky.app/profile/josephcox.bsky.social/post/3n3ow4izmag2o</link>
-      <guid isPermaLink="true">https://bsky.app/profile/josephcox.bsky.social/post/3n3ow4izmag2o</guid>
-      <pubDate>Wed, 02 Dec 2026 13:57:09 +0000</pubDate>
-      <description>New: the new Apple Watch constantly listens to people around you and generates AI summaries. In my tests, it picked up chats I wasn't even a part of. Every ephemeral comment could now be captured by someone with an Apple Watch. And you would probably have no idea www.404media.co/apple-watch-...
-
-❤️ 1786 likes · 🔁 1147 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vk7rduhvom3rq6dyluce5wzf/bafkreidmrleyg5dhwihh4p44updthirclrs4742y3otfdwp6i47s5adm5y" medium="image" />
-    </item>
-    <item>
-      <title>@simonwillison.net: I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar</title>
-      <link>https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q</guid>
-      <pubDate>Wed, 02 Dec 2026 00:19:08 +0000</pubDate>
-      <description>I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...
-
-❤️ 38 likes · 🔁 4 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreifnsmir7cjnq7bmi75j3s66nmigs2kv2iuci3zba7dxwpdo5ytb3y" medium="image" />
+❤️ 522 likes · 🔁 164 reposts</description>
     </item>
   </channel>
 </rss>
