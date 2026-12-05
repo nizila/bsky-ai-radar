@@ -18,30 +18,44 @@ SEED_HANDLES = [
     "wired.com",
     "arstechnica.com",
     "karpathy.bsky.social",
-    "ylecun.bsky.social",
     "emollick.bsky.social",
     "hardmaru.bsky.social",
 ]
 
 # Global viral search queries across ALL of Bluesky (requires BSKY_HANDLE + BSKY_APP_PASSWORD)
 GLOBAL_SEARCH_QUERIES = [
-    "open source AI",
+    # Free LLM APIs, tokens & credits
     "free AI API",
+    "free LLM tokens",
+    "free AI credits",
+    "openrouter free",
+    # Free AI video & image generators / trials
+    "free AI video generator",
+    "free AI image generator",
+    "AI video free trial",
+    "ComfyUI workflow",
+    "Kling OR Veo OR Sora OR Wan2",
+    # Uncensored, local & open-weight models
     "uncensored LLM",
-    "AI video generator",
-    "ComfyUI",
+    "abliterated model",
+    "open source AI model",
+    # AI tricks, prompts, MCP & coding agents
+    "AI trick OR prompt trick",
+    "MCP server github",
+    "Claude Code OR OpenCode",
+    # AI security, jailbreak, pentest & exploits
     "jailbreak LLM",
-    "AI pentest",
-    "github.com AI agent",
+    "prompt injection",
+    "AI pentest OR bug bounty",
 ]
 
 MIN_LIKES_AUTHOR = 8
-MIN_LIKES_GLOBAL = 12
-MAX_POSTS = 35
+MIN_LIKES_GLOBAL = 10
+MAX_POSTS = 45
 
 
 def http_json(url, data=None, token=None):
-    headers = {"User-Agent": "bsky-ai-radar/2.0", "Accept": "application/json"}
+    headers = {"User-Agent": "bsky-ai-radar/2.1", "Accept": "application/json"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
     body = None
@@ -91,7 +105,6 @@ def extract_post_item(post):
     except Exception:
         dt = datetime.now(timezone.utc)
 
-    # Extract thumbnail or embedded external link
     image_url = ""
     embed = post.get("embed") or {}
     images = embed.get("images") or (embed.get("media") or {}).get("images") or []
@@ -123,7 +136,7 @@ def main():
     if token:
         for q in GLOBAL_SEARCH_QUERIES:
             try:
-                qs = urllib.parse.urlencode({"q": q, "sort": "top", "limit": 15, "lang": "en"})
+                qs = urllib.parse.urlencode({"q": q, "sort": "top", "limit": 12, "lang": "en"})
                 data = http_json(f"{AUTH_API}/app.bsky.feed.searchPosts?{qs}", token=token)
                 for post in data.get("posts") or []:
                     if int(post.get("likeCount") or 0) < MIN_LIKES_GLOBAL:
@@ -140,7 +153,7 @@ def main():
             qs = urllib.parse.urlencode({"actor": handle, "limit": 10, "filter": "posts_no_replies"})
             data = http_json(f"{PUBLIC_API}/app.bsky.feed.getAuthorFeed?{qs}")
             for entry in data.get("feed") or []:
-                if entry.get("reason"):  # skip reposts
+                if entry.get("reason"):
                     continue
                 post = entry.get("post") or {}
                 if int(post.get("likeCount") or 0) < MIN_LIKES_AUTHOR:
@@ -160,7 +173,7 @@ def main():
         "  <channel>",
         "    <title>Bluesky AI Viral Radar</title>",
         "    <link>https://bsky.app</link>",
-        "    <description>Global viral AI news, free APIs, uncensored models, security and open source from Bluesky</description>",
+        "    <description>Global viral AI news, free APIs, free video/image trials, uncensored models, tricks, security and open source from Bluesky</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
     ]
     for it in items:
