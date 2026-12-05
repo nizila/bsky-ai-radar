@@ -17,6 +17,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Fetch viral AI posts
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: python fetch_bsky.py
       - name: Commit RSS feed
         run: |
