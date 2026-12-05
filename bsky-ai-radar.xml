@@ -3,31 +3,286 @@
   <channel>
     <title>Bluesky AI Viral Radar</title>
     <link>https://bsky.app</link>
-    <description>Viral AI news, free APIs, video tools and open source from Bluesky</description>
-    <lastBuildDate>Sat, 05 Dec 2026 00:17:18 +0000</lastBuildDate>
+    <description>Global viral AI news, free APIs, uncensored models, security and open source from Bluesky</description>
+    <lastBuildDate>Sat, 05 Dec 2026 09:31:43 +0000</lastBuildDate>
     <item>
-      <title>@seanhollister.bsky.social: So happy to say I landed Bo Moore (@usebomswisely.bsky.social)'s first big freelance story since he left IGN!  </title>
-      <link>https://bsky.app/profile/seanhollister.bsky.social/post/3n3uhcsbrdk25</link>
-      <guid isPermaLink="true">https://bsky.app/profile/seanhollister.bsky.social/post/3n3uhcsbrdk25</guid>
-      <pubDate>Fri, 04 Dec 2026 18:48:13 +0000</pubDate>
-      <description>So happy to say I landed Bo Moore (@usebomswisely.bsky.social)'s first big freelance story since he left IGN!  
+      <title>@simonwillison.net: "You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over </title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27</guid>
+      <pubDate>Sat, 05 Dec 2026 02:53:47 +0000</pubDate>
+      <description>"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale."
 
-When new tools let creators blend real and imaginary video, how much can you trust what you see? He investigated them for us. 
+I'm very optimistic about this pattern of personal software
 
-www.theverge.com/tech/1050110...
-
-❤️ 12 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tord34qlimhlwoycluitatyj/bafkreievpz7ohjnn2ojdzi7kgkahvtkubynq7qcqjia3yatjwven76cou4" medium="image" />
+❤️ 81 likes · 🔁 3 reposts</description>
     </item>
     <item>
-      <title>@theverge.com: Google’s latest smartwatch offers more accurate GPS tracking, better health metrics, and offline access to Gemini. www.theverge.com/gadgets/</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n3u3j6sj3t2u</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3u3j6sj3t2u</guid>
-      <pubDate>Fri, 04 Dec 2026 15:17:01 +0000</pubDate>
-      <description>Google’s latest smartwatch offers more accurate GPS tracking, better health metrics, and offline access to Gemini. www.theverge.com/gadgets/1049...
+      <title>@simonwillison.net: Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using We</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27</guid>
+      <pubDate>Sat, 05 Dec 2026 02:24:41 +0000</pubDate>
+      <description>Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide
 
-❤️ 7 likes · 🔁 0 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreian7rhmt3recdzkwy4wbjq33j7hliilio455pedna43str6ce5fxe" medium="image" />
+It even supports plugins!
+
+www.youtube.com/watch?v=NbAp...
+https://www.youtube.com/watch?v=NbAp4H3FQms
+
+❤️ 17 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreias7j2x4pxkunwlfbyy4dms7tbi3x45icp5uvst45xlpdi7bx43ky" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3v5uasojm2a</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3v5uasojm2a</guid>
+      <pubDate>Sat, 05 Dec 2026 01:31:41 +0000</pubDate>
+      <description>In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 22 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreibua32itxnnbeaesyw7eb7sfocs2sbchi5srqy7u35icnjtg3pw4a" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: OpenAI’s annualized revenue reportedly hovers at $50B</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3uzptoy4z2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3uzptoy4z2q</guid>
+      <pubDate>Sat, 05 Dec 2026 00:17:38 +0000</pubDate>
+      <description>OpenAI’s annualized revenue reportedly hovers at $50B
+https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 13 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreigjqslafnbt76zp4dgtgpydntfhsvfzb5q3m7uu4lgnojrvmee2mm" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: A ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start. www.theverge.com/tech/1050757...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3uxfgv2pp2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3uxfgv2pp2h</guid>
+      <pubDate>Fri, 04 Dec 2026 23:36:00 +0000</pubDate>
+      <description>A ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start. www.theverge.com/tech/1050757...
+https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+
+❤️ 29 likes · 🔁 15 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreib4ubwm73h5miyzrfwykeotrengai4byhoiusjltjk7e3zfq3erni" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: Do you think you’re surrounded by NPCs? That may be the Turbo Hitler Syndrome talking. www.theverge.com/tldr/1050779...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3uvyqj4pg2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3uvyqj4pg2v</guid>
+      <pubDate>Fri, 04 Dec 2026 23:11:00 +0000</pubDate>
+      <description>Do you think you’re surrounded by NPCs? That may be the Turbo Hitler Syndrome talking. www.theverge.com/tldr/1050779...
+https://www.theverge.com/tldr/1050779/dare-for-adults
+
+❤️ 53 likes · 🔁 14 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreigjwisgmalju7w7jwgm47z3qhbpfmxyibkznnchrirhobkh4orqiu" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix. www.theverge.com/gadgets/1050...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3uvi6zgh32f</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3uvi6zgh32f</guid>
+      <pubDate>Fri, 04 Dec 2026 23:01:45 +0000</pubDate>
+      <description>President Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix. www.theverge.com/gadgets/1050...
+https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+
+❤️ 15 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreidt46hjbbfajrb2a2wphgx2dqhm4vjvyhz2o5pxlaybgromifoine" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: Yo is back to remind us of a time when the internet was fun</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3uti67uxy2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3uti67uxy2k</guid>
+      <pubDate>Fri, 04 Dec 2026 22:25:59 +0000</pubDate>
+      <description>Yo is back to remind us of a time when the internet was fun
+https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 10 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifaxoheikfvlvknkd3dsuapm6gszzyhcxfmd2vgrhbjnewj67jvfm" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3uspk3wp32r</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3uspk3wp32r</guid>
+      <pubDate>Fri, 04 Dec 2026 22:12:12 +0000</pubDate>
+      <description>TSMC adds $100B to Arizona factory because everyone is thirsty for chips
+https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 13 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreidyzv7xhcolsthm3okvaz4qqmi42mwifkjq3w4jx4ktij46xbpcla" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: A NASA employee found the missing Moon rover wheel listed on Facebook Marketplace for $2,000.﻿ www.theverge.com/science/1050...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3urarb6oc2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3urarb6oc2h</guid>
+      <pubDate>Fri, 04 Dec 2026 21:46:00 +0000</pubDate>
+      <description>A NASA employee found the missing Moon rover wheel listed on Facebook Marketplace for $2,000.﻿ www.theverge.com/science/1050...
+https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
+
+❤️ 43 likes · 🔁 11 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiajfe5znd5theyhqjuz7bqtleba6wzqpyw5cc37v7jogxvtluvlm4" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3uoyag7qq26</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3uoyag7qq26</guid>
+      <pubDate>Fri, 04 Dec 2026 21:05:29 +0000</pubDate>
+      <description>OpenAI is restricting its independent evaluators, Apollo Research exec says
+https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 9 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreif2fwjqn2apgjrypgkb7qbtbh45mrgu2c26hzhtyjka2plokplmuy" medium="image" />
+    </item>
+    <item>
+      <title>@arstechnica.com: Europe’s only serious effort to develop its own crew spacecraft ended in 1992, when government ministers abandoned the Hermes spaceplane pro</title>
+      <link>https://bsky.app/profile/arstechnica.com/post/3n3uoo2ytik2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3uoo2ytik2b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:59:48 +0000</pubDate>
+      <description>Europe’s only serious effort to develop its own crew spacecraft ended in 1992, when government ministers abandoned the Hermes spaceplane program before a flight-worthy prototype was ever built.
+https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
+
+❤️ 40 likes · 🔁 10 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreif6rfins6i6dq2tldxb5mxgfjgqmnza22hmt3cbog4sbho2qlej4y" medium="image" />
+    </item>
+    <item>
+      <title>@arstechnica.com: The challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market.</title>
+      <link>https://bsky.app/profile/arstechnica.com/post/3n3uonmzpus2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3uonmzpus2b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:59:33 +0000</pubDate>
+      <description>The challenge saw human medics supported by robots working in a scenario where a tornado had just ripped through an open-air market.
+https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
+
+❤️ 20 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreiezdfqxex3p42qrkahzszy7d2lof5xxm3mdnu2vn66wfdvbjr4ske" medium="image" />
+    </item>
+    <item>
+      <title>@arstechnica.com: The undisturbed tombs (and their cultural treasures) could help resolve a long-standing debate about a key period in Maya history.</title>
+      <link>https://bsky.app/profile/arstechnica.com/post/3n3ujjnhh6k2a</link>
+      <guid isPermaLink="true">https://bsky.app/profile/arstechnica.com/post/3n3ujjnhh6k2a</guid>
+      <pubDate>Fri, 04 Dec 2026 19:27:51 +0000</pubDate>
+      <description>The undisturbed tombs (and their cultural treasures) could help resolve a long-standing debate about a key period in Maya history.
+https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
+
+❤️ 132 likes · 🔁 36 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreigvf42nmuxpzu5uh2jwiz4ykmpwkrsjz5meztsujlkgzulv6gjroa" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, wit</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d</guid>
+      <pubDate>Fri, 04 Dec 2026 19:24:42 +0000</pubDate>
+      <description>Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators."
+
+❤️ 169 likes · 🔁 21 reposts</description>
+    </item>
+    <item>
+      <title>@techcrunch.com: Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3uhqs37ib2o</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3uhqs37ib2o</guid>
+      <pubDate>Fri, 04 Dec 2026 18:56:03 +0000</pubDate>
+      <description>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger
+https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 21 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreia6mvgyi75ghuz7ytd74p7m4nnyc2qhzsetxsg6hkecuul7zed234" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: The president said he and Nvidia’s CEO are on the same team. www.theverge.com/policy/10505...</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3uh6uwijy2f</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3uh6uwijy2f</guid>
+      <pubDate>Fri, 04 Dec 2026 18:46:00 +0000</pubDate>
+      <description>The president said he and Nvidia’s CEO are on the same team. www.theverge.com/policy/10505...
+https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
+
+❤️ 34 likes · 🔁 9 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreigayiqhhcurxfcrpb2glstepfpjgpqxiku742thyechduusl6qzdq" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: The open-style earbuds offer fewer frills, but they’re not a bad bet if you couldn't care less about volume controls. www.theverge.com/gadge</title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3uedorbda2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3uedorbda2v</guid>
+      <pubDate>Fri, 04 Dec 2026 17:55:00 +0000</pubDate>
+      <description>The open-style earbuds offer fewer frills, but they’re not a bad bet if you couldn't care less about volume controls. www.theverge.com/gadgets/1050...
+https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
+
+❤️ 14 likes · 🔁 0 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreih3iad2cbc2vzyl4xozuspyhny5zpulznby3gcsy5hto2vwonzcsm" medium="image" />
+    </item>
+    <item>
+      <title>@theverge.com: "My inbox is currently full of developers panicking and trying to figure out their next steps following the cancellation of February’s Next </title>
+      <link>https://bsky.app/profile/theverge.com/post/3n3u7mwww2s2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n3u7mwww2s2d</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:44 +0000</pubDate>
+      <description>"My inbox is currently full of developers panicking and trying to figure out their next steps following the cancellation of February’s Next Fest."
+https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled
+
+❤️ 21 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreicsqee62ahljwndif7rnrq5hb2q4gite5v2orehknipritzeslklu" medium="image" />
+    </item>
+    <item>
+      <title>@404media.co: This week, we discuss bad summaries and worse ads.</title>
+      <link>https://bsky.app/profile/404media.co/post/3n3u7me5gss2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3u7me5gss2g</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:23 +0000</pubDate>
+      <description>This week, we discuss bad summaries and worse ads.
+https://www.404media.co/behind-the-blog-you-can-hear-everything/
+
+❤️ 22 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreig7cr5pcbaz3xeaqfdorhxuzrdxkwyxsuqjrmezmfj7e2fcusctxu" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3u6b2biw72i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3u6b2biw72i</guid>
+      <pubDate>Fri, 04 Dec 2026 16:06:10 +0000</pubDate>
+      <description>The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.
+https://buff.ly/rVZarAn
+
+❤️ 361 likes · 🔁 71 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreiammstt7aoff7ijqxsy5geaqfp6nipzwzi5okt4illw7lpubqgdhq" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you mi</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3u4ygehdm2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3u4ygehdm2g</guid>
+      <pubDate>Fri, 04 Dec 2026 15:43:27 +0000</pubDate>
+      <description>The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.
+https://buff.ly/kUWn0PH
+
+❤️ 54 likes · 🔁 10 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreibdyf4h5knt7iyvvh3aj5zvrmsjsmpridb627sudzflxfo2p3tfou" medium="image" />
+    </item>
+    <item>
+      <title>@404media.co: The inventors of Groove Thing literally want the music inside of you...</title>
+      <link>https://bsky.app/profile/404media.co/post/3n3u2djlzw22p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3u2djlzw22p</guid>
+      <pubDate>Fri, 04 Dec 2026 14:55:59 +0000</pubDate>
+      <description>The inventors of Groove Thing literally want the music inside of you...
+
+@samleecole.bsky.social explains.
+
+Read more now: www.404media.co/groove-thing...
+
+❤️ 47 likes · 🔁 8 reposts</description>
+    </item>
+    <item>
+      <title>@techcrunch.com: No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n3tz4f5fxe2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3tz4f5fxe2k</guid>
+      <pubDate>Fri, 04 Dec 2026 14:34:06 +0000</pubDate>
+      <description>No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)
+https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 10 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreib3kw6igu3agfz2zxpi5mpzqrrzyyno7zseshimhfl4dyw7ebi7ry" medium="image" />
+    </item>
+    <item>
+      <title>@404media.co: A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.</title>
+      <link>https://bsky.app/profile/404media.co/post/3n3tyvsdocv26</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3tyvsdocv26</guid>
+      <pubDate>Fri, 04 Dec 2026 14:30:24 +0000</pubDate>
+      <description>A new government report said that the ‘lunar economy’ could generate hundreds of billions of dollars by 2050.
+https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
+
+❤️ 66 likes · 🔁 22 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiagtck4wwjtlxkyelq6tn2ar4nha4f3kldbpng7r6kpohhdy62rzq" medium="image" />
     </item>
     <item>
       <title>@techcrunch.com: The biggest obstacle to runaway AI is paying for compute</title>
@@ -35,9 +290,88 @@ www.theverge.com/tech/1050110...
       <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n3ttvp4eug2b</guid>
       <pubDate>Fri, 04 Dec 2026 13:00:53 +0000</pubDate>
       <description>The biggest obstacle to runaway AI is paying for compute
+https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 18 likes · 🔁 4 reposts</description>
+❤️ 19 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreigo6yzvtxwfzov3ihnrtsmho36j7k7bajssqw5shoz4w5jyqpimym" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: The EU has banned apps that can manipulate images to remove people's clothing without their consent.  But many of the most popular nudificat</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3ttffbfcc2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3ttffbfcc2p</guid>
+      <pubDate>Fri, 04 Dec 2026 12:51:46 +0000</pubDate>
+      <description>The EU has banned apps that can manipulate images to remove people's clothing without their consent.  But many of the most popular nudification websites are still available to EU residents, researchers have found.
+https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/
+
+❤️ 41 likes · 🔁 14 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreics4j7jl3zbnwqku3hvxviujmxv2buk4ohv7yycxoepwx4ldw33nq" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the C</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3tqmwsn6r2i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3tqmwsn6r2i</guid>
+      <pubDate>Fri, 04 Dec 2026 12:02:16 +0000</pubDate>
+      <description>Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.
+https://buff.ly/sDLMbAb
+
+❤️ 170 likes · 🔁 76 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreibmzofbmcnj6fw6p6rhf5ntsk5jqnrtzp52yiklic4wqetahms3my" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: ICYMI: Nvidia CEO Jensen Huang spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously nai</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3tqmdd7is2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3tqmdd7is2p</guid>
+      <pubDate>Fri, 04 Dec 2026 12:01:57 +0000</pubDate>
+      <description>ICYMI: Nvidia CEO Jensen Huang spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive. www.wired.com/story/jensen...
+
+❤️ 81 likes · 🔁 16 reposts</description>
+    </item>
+    <item>
+      <title>@wired.com: Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday che</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3tnh5wuyy2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3tnh5wuyy2k</guid>
+      <pubDate>Fri, 04 Dec 2026 11:05:21 +0000</pubDate>
+      <description>Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.
+https://buff.ly/rkQ0NKP
+
+❤️ 151 likes · 🔁 37 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreifhf6iwzjtcfv5wtrecw53xd2izhpaw63mte5mdmxsbqs5zs4l2k4" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3tlqxr6t62z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3tlqxr6t62z</guid>
+      <pubDate>Fri, 04 Dec 2026 10:35:03 +0000</pubDate>
+      <description>Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.
+https://buff.ly/B38QAas
+
+❤️ 59 likes · 🔁 16 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreigklczjgzzbwxbf4wduos6am3otzfinbk5pls6owbs44je6h57cee" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3tjywf6kt2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3tjywf6kt2h</guid>
+      <pubDate>Fri, 04 Dec 2026 10:03:42 +0000</pubDate>
+      <description>One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.
+https://buff.ly/LQcDMr3
+
+❤️ 72 likes · 🔁 24 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreid6eyvzvgifcgg3xnqpxgznywrcw6wss47iwyyeizaqy62xzdzgvm" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: Marion Tinsley, checkers</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z</guid>
+      <pubDate>Fri, 04 Dec 2026 02:14:08 +0000</pubDate>
+      <description>Marion Tinsley, checkers
+"Psyho" Dębiak, heuristic programming.
+Lee Sedol, Go
+Ruslan Ponomariov, chess
+
+All are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.
+
+❤️ 32 likes · 🔁 4 reposts</description>
     </item>
     <item>
       <title>@simonwillison.net: Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-t</title>
@@ -47,31 +381,21 @@ www.theverge.com/tech/1050110...
       <description>Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables
 
 It starts with "uvx --pre datasette sightings.db --create --root" - no install needed simonwillison.net/2026/Dec/3/c...
+https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
 
 ❤️ 29 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiaiz6e525mpq6wlfylwu5xlymfe3atwqpfccccobstfuje2x6on64" medium="image" />
     </item>
     <item>
-      <title>@404media.co: From scoops on technology ICE is using to Meta's AI slop era, we wouldn't be able to do what we do without your support. </title>
-      <link>https://bsky.app/profile/404media.co/post/3n3rktkikz22n</link>
-      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n3rktkikz22n</guid>
-      <pubDate>Thu, 03 Dec 2026 15:13:18 +0000</pubDate>
-      <description>From scoops on technology ICE is using to Meta's AI slop era, we wouldn't be able to do what we do without your support. 
+      <title>@wired.com: Nvidia CEO Jensen Huang appeared before the Senate Banking Committee today, where lawmakers grilled him on Nvidia’s compliance with export c</title>
+      <link>https://bsky.app/profile/wired.com/post/3n3sepmwans2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n3sepmwans2v</guid>
+      <pubDate>Thu, 03 Dec 2026 22:56:23 +0000</pubDate>
+      <description>Nvidia CEO Jensen Huang appeared before the Senate Banking Committee today, where lawmakers grilled him on Nvidia’s compliance with export controls, its business dealings with Megaspeed, and, most critically, what Huang knew and when he knew it.
+https://www.wired.com/story/jensen-huangs-story-keeps-changing/
 
-We are a journalist-founded media company. To celebrate cyberhackers and cyberbreaches, you can get 25% off an annual 404 Media subscription for a very limited time.
-
-❤️ 62 likes · 🔁 19 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreif6jdtjwm52si5z743orbhiexn54tvm5ehezzltl7b4ri3jvm33xa" medium="image" />
-    </item>
-    <item>
-      <title>@simonwillison.net: Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automaticall</title>
-      <link>https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</link>
-      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</guid>
-      <pubDate>Thu, 03 Dec 2026 00:26:51 +0000</pubDate>
-      <description>Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV...
-
-❤️ 32 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreieohuyipxvenpgyjwyc7kx4r5w3a2zc7dgbkozwmn3awqgo5warry" medium="image" />
+❤️ 98 likes · 🔁 21 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreihbtyd4my32xd3hctwj6f4qelhxjtjgonbbbm7smzp24ujfzy6wee" medium="image" />
     </item>
   </channel>
 </rss>
