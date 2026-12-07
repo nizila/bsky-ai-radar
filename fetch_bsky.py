@@ -9,7 +9,6 @@ from xml.sax.saxutils import escape
 PUBLIC_API = "https://public.api.bsky.app/xrpc"
 AUTH_API = "https://bsky.social/xrpc"
 
-# Verified active AI/Tech/Security handles on Bluesky
 SEED_HANDLES = [
     "simonwillison.net",
     "404media.co",
@@ -22,28 +21,30 @@ SEED_HANDLES = [
     "hardmaru.bsky.social",
 ]
 
-# Global viral search queries across ALL of Bluesky (requires BSKY_HANDLE + BSKY_APP_PASSWORD)
+# Dynamic discovery queries for Bluesky Algorithmic Custom Feeds (For You / Community Feeds)
+ALGORITHMIC_FEED_TOPICS = [
+    "AI",
+    "Machine Learning",
+    "Cybersecurity",
+    "Open Source",
+]
+
 GLOBAL_SEARCH_QUERIES = [
-    # Free LLM APIs, tokens & credits
     "free AI API",
     "free LLM tokens",
     "free AI credits",
     "openrouter free",
-    # Free AI video & image generators / trials
     "free AI video generator",
     "free AI image generator",
     "AI video free trial",
     "ComfyUI workflow",
     "Kling OR Veo OR Sora OR Wan2",
-    # Uncensored, local & open-weight models
     "uncensored LLM",
     "abliterated model",
     "open source AI model",
-    # AI tricks, prompts, MCP & coding agents
     "AI trick OR prompt trick",
     "MCP server github",
     "Claude Code OR OpenCode",
-    # AI security, jailbreak, pentest & exploits
     "jailbreak LLM",
     "prompt injection",
     "AI pentest OR bug bounty",
@@ -51,11 +52,12 @@ GLOBAL_SEARCH_QUERIES = [
 
 MIN_LIKES_AUTHOR = 8
 MIN_LIKES_GLOBAL = 10
-MAX_POSTS = 45
+MIN_LIKES_ALGO_FEED = 12
+MAX_POSTS = 50
 
 
 def http_json(url, data=None, token=None):
-    headers = {"User-Agent": "bsky-ai-radar/2.1", "Accept": "application/json"}
+    headers = {"User-Agent": "bsky-ai-radar/2.2", "Accept": "application/json"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
     body = None
@@ -83,6 +85,23 @@ def get_auth_token():
     except Exception as e:
         print(f"AUTH FAILED: {e}")
         return None
+
+
+def discover_algorithmic_feeds():
+    uris = []
+    seen = set()
+    for topic in ALGORITHMIC_FEED_TOPICS:
+        try:
+            qs = urllib.parse.urlencode({"query": topic, "limit": 2})
+            data = http_json(f"{PUBLIC_API}/app.bsky.unspecced.getPopularFeedGenerators?{qs}")
+            for gen in data.get("feeds") or []:
+                uri = gen.get("uri")
+                if uri and uri not in seen:
+                    seen.add(uri)
+                    uris.append((gen.get("displayName") or topic, uri))
+        except Exception as e:
+            print(f"Feed discovery failed ({topic}): {e}")
+    return uris[:6]
 
 
 def extract_post_item(post):
@@ -132,7 +151,24 @@ def main():
     collected = {}
     token = get_auth_token()
 
-    # 1. Global viral search across all of Bluesky (if authenticated)
+    # 1. Bluesky Algorithmic Custom Feeds (For You / Community Feeds)
+    algo_feeds = discover_algorithmic_feeds()
+    print(f"Discovered {len(algo_feeds)} algorithmic feeds: {[name for name, _ in algo_feeds]}")
+    for feed_name, feed_uri in algo_feeds:
+        try:
+            qs = urllib.parse.urlencode({"feed": feed_uri, "limit": 15})
+            data = http_json(f"{PUBLIC_API}/app.bsky.feed.getFeed?{qs}")
+            for entry in data.get("feed") or []:
+                post = entry.get("post") or {}
+                if int(post.get("likeCount") or 0) < MIN_LIKES_ALGO_FEED:
+                    continue
+                item = extract_post_item(post)
+                if item:
+                    collected[item["id"]] = item
+        except Exception as e:
+            print(f"Algorithmic feed fetch failed ({feed_name}): {e}")
+
+    # 2. Global viral search across all of Bluesky (if authenticated)
     if token:
         for q in GLOBAL_SEARCH_QUERIES:
             try:
@@ -147,7 +183,7 @@ def main():
             except Exception as e:
                 print(f"Global search failed ({q}): {e}")
 
-    # 2. Seed author feeds (public API, no auth needed)
+    # 3. Seed author feeds
     for handle in SEED_HANDLES:
         try:
             qs = urllib.parse.urlencode({"actor": handle, "limit": 10, "filter": "posts_no_replies"})
@@ -173,14 +209,14 @@ def main():
         "  <channel>",
         "    <title>Bluesky AI Viral Radar</title>",
         "    <link>https://bsky.app</link>",
-        "    <description>Global viral AI news, free APIs, free video/image trials, uncensored models, tricks, security and open source from Bluesky</description>",
+        "    <description>Global viral AI news, algorithmic feeds, free APIs, uncensored models, tricks, security and open source from Bluesky</description>",
         f"    <lastBuildDate>{escape(now_rfc)}</lastBuildDate>",
     ]
     for it in items:
         lines.append("    <item>")
         lines.append(f"      <title>{escape(it['title'])}</title>")
         lines.append(f"      <link>{escape(it['link'])}</link>")
-        lines.append(f"      <guid isPermaLink=\"true\">{escape(it['link'])}</guid>")
+        lines.append(f'      <guid isPermaLink="true">{escape(it["link"])}</guid>')
         lines.append(f"      <pubDate>{escape(format_datetime(it['pubDate']))}</pubDate>")
         lines.append(f"      <description>{escape(it['description'])}</description>")
         if it["image"]:
