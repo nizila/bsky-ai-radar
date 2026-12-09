@@ -30,30 +30,97 @@ ALGORITHMIC_FEED_TOPICS = [
 ]
 
 GLOBAL_SEARCH_QUERIES = [
+    # --- 1. Free LLM APIs, Tokens, Credits & GPUs ---
     "free AI API",
     "free LLM tokens",
     "free AI credits",
     "openrouter free",
+    "free API key LLM",
+    "free GPU AI",
+    "AI promo code OR free tier",
+
+    # --- 2. AI Video, Image, Audio & Free Trials ---
     "free AI video generator",
     "free AI image generator",
     "AI video free trial",
     "ComfyUI workflow",
     "Kling OR Veo OR Sora OR Wan2",
+    "Flux OR Seedance OR Hailuo",
+    "open source video model",
+    "AI voice clone OR lip sync",
+
+    # --- 3. Uncensored, Abliterated & Local AI Models ---
     "uncensored LLM",
     "abliterated model",
+    "heretic LLM OR uncensored AI",
     "open source AI model",
+    "GGUF OR Ollama OR llama.cpp",
+    "local LLM breakthrough",
+
+    # --- 4. AI Tricks, Prompts, Coding Agents & Automation ---
     "AI trick OR prompt trick",
+    "system prompt leak",
     "MCP server github",
     "Claude Code OR OpenCode",
+    "Cursor OR Windsurf OR Cline",
+    "AI agent workflow github",
+    "n8n AI automation",
+
+    # --- 5. AI Hacking, Offensive AI & LLM Red Teaming ---
     "jailbreak LLM",
     "prompt injection",
     "AI pentest OR bug bounty",
+    "autonomous pentest AI",
+    "AI exploit generator",
+    "offensive AI OR red team LLM",
+    "MCP vulnerability OR exploit",
+    "guardrail bypass LLM",
+
+    # --- 6. Camera, CCTV, IoT & Hardware Hacking ---
+    "IP camera exploit OR CVE",
+    "CCTV vulnerability OR RTSP",
+    "Hikvision OR Dahua exploit",
+    "IoT 0day OR firmware exploit",
+    "Shodan webcam OR IoT",
+    "Flipper Zero exploit OR firmware",
+    "Bluetooth OR RFID OR SDR hack",
+
+    # --- 7. Mobile Hacking (Android, iOS, Termux & NetHunter) ---
+    "Android 0day OR kernel exploit",
+    "iOS exploit OR jailbreak",
+    "Termux hacking tool github",
+    "Kali NetHunter",
+    "APK reverse engineering OR Frida",
+    "mobile spyware OR 0-click",
+    "Android root PoC github",
+
+    # --- 8. Internet, Wi-Fi, Router & Network Exploits ---
+    "WiFi hack OR WPA3 exploit",
+    "router 0day OR CVE",
+    "Cisco OR Fortinet OR MikroTik CVE",
+    "VPN exploit OR firewall RCE",
+    "DNS hijack OR BGP hijack",
+    "MitM OR Evil Twin OR packet sniffer",
+    "network pentest tool github",
+
+    # --- 9. Exploits, CVEs, Bug Bounty, Breaches & Red Team ---
+    "CVE-2026",
+    "0day OR zero-day exploit",
+    "RCE PoC github",
+    "LPE OR privilege escalation PoC",
+    "auth bypass OR SSRF exploit",
+    "bug bounty writeup",
+    "Pwn2Own exploit",
+    "data breach OR infostealer",
+    "red team tool github",
+    "Nuclei template OR C2 framework",
+]
 ]
 
 MIN_LIKES_AUTHOR = 8
 MIN_LIKES_GLOBAL = 10
 MIN_LIKES_ALGO_FEED = 12
-MAX_POSTS = 50
+MAX_POSTS = 80
 
 
 def http_json(url, data=None, token=None):
@@ -92,7 +159,8 @@ def discover_algorithmic_feeds():
     seen = set()
     for topic in ALGORITHMIC_FEED_TOPICS:
         try:
-            qs = urllib.parse.urlencode({"query": topic, "limit": 2})
+            qs = urllib.parse.urlencode({"q": q, "sort": "top", "limit": 8, "lang": "en"})
+            time.sleep(0.2)
             data = http_json(f"{PUBLIC_API}/app.bsky.unspecced.getPopularFeedGenerators?{qs}")
             for gen in data.get("feeds") or []:
                 uri = gen.get("uri")
