@@ -4,18 +4,69 @@
     <title>Bluesky AI Viral Radar</title>
     <link>https://bsky.app</link>
     <description>Global viral AI news, algorithmic feeds, free APIs, uncensored models, tricks, security and open source from Bluesky</description>
-    <lastBuildDate>Wed, 09 Dec 2026 00:23:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:06:50 +0000</lastBuildDate>
     <item>
-      <title>@sarahscrumbs.bsky.social: I introduce you to Gandalf, the great blue heron. 🧙🏼‍♂️</title>
-      <link>https://bsky.app/profile/sarahscrumbs.bsky.social/post/3n46yxl5ktk27</link>
-      <guid isPermaLink="true">https://bsky.app/profile/sarahscrumbs.bsky.social/post/3n46yxl5ktk27</guid>
-      <pubDate>Tue, 08 Dec 2026 23:30:42 +0000</pubDate>
-      <description>I introduce you to Gandalf, the great blue heron. 🧙🏼‍♂️
+      <title>@doublepulsar.com: Technical details are now public, there’s even ../ path traversal because Ross and Rachel are dating again  www.vulncheck.com/blog/cve-202..</title>
+      <link>https://bsky.app/profile/doublepulsar.com/post/3n47qwj3edk2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/doublepulsar.com/post/3n47qwj3edk2q</guid>
+      <pubDate>Wed, 09 Dec 2026 06:39:36 +0000</pubDate>
+      <description>Technical details are now public, there’s even ../ path traversal because Ross and Rachel are dating again  www.vulncheck.com/blog/cve-202...
+https://www.vulncheck.com/blog/cve-2026-142748-nemesiis
 
-#ArtAdventCalendar #birds #birdart #lordoftherings #lotr
+❤️ 16 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6bk4sb3yjxcbvpap7tnclaic/bafkreibpnfspy2iat3hh23t5eskssdbelmjqi55xv56nrv6r65eoccspwm" medium="image" />
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: Excited to share AutoSim from our team at #NeurIPS2026!</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b</guid>
+      <pubDate>Wed, 09 Dec 2026 05:23:59 +0000</pubDate>
+      <description>Excited to share AutoSim from our team at #NeurIPS2026!
 
-❤️ 15 likes · 🔁 1 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nsl6yynl2zpi4iala7ai7rpg/bafkreid2dzebztnmwcgsvtspipdde6hpe4g7wsbyj3poturcgnh4dyp2tu" medium="image" />
+Instead of fitting black-box neural weights to physics data, AutoSim uses coding agents + open-ended search to write readable numerical solvers, outperforming neural nets on long-horizon rollouts. Powered by Fugu! 🐡
+
+❤️ 17 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7chsbgw6o6oh5oiglpgc3467/bafkreifvgb4zwg4im26mrklgumoibzdzxnwjvyka4i2mpxor5q6kqvv324" medium="image" />
+    </item>
+    <item>
+      <title>@savisaluwadana.bsky.social: Building an indie game as a student?</title>
+      <link>https://bsky.app/profile/savisaluwadana.bsky.social/post/3n47hpq3kls2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/savisaluwadana.bsky.social/post/3n47hpq3kls2b</guid>
+      <pubDate>Wed, 09 Dec 2026 03:54:44 +0000</pubDate>
+      <description>Building an indie game as a student?
+
+Imagine experimenting with multiplayer backends, leaderboards, matchmaking and cloud storage without paying upfront.
+
+Eligible students get $100 in Azure credits.
+
+azure.microsoft.com/en-us/free/s...
+
+#GameDev #IndieDev
+https://azure.microsoft.com/en-us/free/students/?wt.mc_id=studentamb_696838
+
+❤️ 11 likes · 🔁 4 reposts</description>
+    </item>
+    <item>
+      <title>@simonwillison.net: Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for in</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z</guid>
+      <pubDate>Wed, 09 Dec 2026 02:14:45 +0000</pubDate>
+      <description>Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data www.youtube.com/watch?v=bCYr...
+https://www.youtube.com/watch?v=bCYrY5N1Rzo
+
+❤️ 15 likes · 🔁 0 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiddop3q6mqvsvozaq7n57a4u4rtak3z4yk5sayvkvzcsl4nvimgf4" medium="image" />
+    </item>
+    <item>
+      <title>@techcrunch.com: Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n472jolkbl2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n472jolkbl2q</guid>
+      <pubDate>Tue, 08 Dec 2026 23:58:43 +0000</pubDate>
+      <description>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
+https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/?utm_source=dlvr.it&amp;utm_medium=bluesky
+
+❤️ 14 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreifqhh43ifpasau5qftr56oxrfrydlouwywlqhgcqkz3nu3d6ky2wu" medium="image" />
     </item>
     <item>
       <title>@xkeeper.net: to be clear: I don't know how much actual money was involved here, because like everything AI related, numbers are made-up bullshit. I don't</title>
@@ -24,7 +75,7 @@
       <pubDate>Tue, 08 Dec 2026 23:27:11 +0000</pubDate>
       <description>to be clear: I don't know how much actual money was involved here, because like everything AI related, numbers are made-up bullshit. I don't use AI shit so I don't know if this is secretly "we'll let you spend a thousand but it's in Free Asshole Credits so it doesn't count" or whatever the fuck
 
-❤️ 24 likes · 🔁 0 reposts</description>
+❤️ 51 likes · 🔁 0 reposts</description>
     </item>
     <item>
       <title>@techcrunch.com: Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
@@ -34,7 +85,7 @@
       <description>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers
 https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 11 likes · 🔁 1 reposts</description>
+❤️ 22 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreihbllozzrdeenpdmviulskqlv2z3ywfjm53hnxekl26ysz5l5mz7i" medium="image" />
     </item>
     <item>
@@ -45,22 +96,8 @@ https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-thei
       <description>‘We believe we can compete with YouTube in terms of eyeballs,‘ Ynon Kreiz said. www.theverge.com/streaming/10...
 https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
 
-❤️ 11 likes · 🔁 1 reposts</description>
+❤️ 18 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreic7qriq7z76khbf2fq52za3y73mpggstobktuukp5yzrjzhwlrkjy" medium="image" />
-    </item>
-    <item>
-      <title>@tstld.bsky.social: New sketch of a sparrow</title>
-      <link>https://bsky.app/profile/tstld.bsky.social/post/3n46tqtbfgk2o</link>
-      <guid isPermaLink="true">https://bsky.app/profile/tstld.bsky.social/post/3n46tqtbfgk2o</guid>
-      <pubDate>Tue, 08 Dec 2026 21:57:26 +0000</pubDate>
-      <description>New sketch of a sparrow 
-
-Graphite on paper 
-
-#art 🦉🐡
-
-❤️ 44 likes · 🔁 9 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dvmqpaw6qrrtmdi3evyvzbuc/bafkreign3b7ywpaehdcsvff2gxsjgff4rt6uka364cptxg37jcvvpzha4u" medium="image" />
     </item>
     <item>
       <title>@arstechnica.com: The average cost of a new car is expected to be $300 higher in 2027 because automakers are struggling to compete with tech companies in secu</title>
@@ -70,7 +107,7 @@ Graphite on paper
       <description>The average cost of a new car is expected to be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the latest analysis.
 https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
 
-❤️ 46 likes · 🔁 22 reposts</description>
+❤️ 66 likes · 🔁 36 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreiempbd2ooe6vyjmwf5fjgovazzwxovjtniorn5crkttoku5ytduuy" medium="image" />
     </item>
     <item>
@@ -81,7 +118,7 @@ https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new
       <description>Based on BMI calculations, 50 percent of participants on retatrutide were no longer considered to have obesity by the end of the trial, and 19 percent were considered to have a healthy weight.
 https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
 
-❤️ 29 likes · 🔁 8 reposts</description>
+❤️ 45 likes · 🔁 11 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreigjte2irhdssllbbh23yye4rmxzu5uo6xjhlw77diymwqswskvhde" medium="image" />
     </item>
     <item>
@@ -92,7 +129,7 @@ https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as
       <description>The safeguards prevent people from using Claude to find new ways to break cryptography. www.theverge.com/ai-artificia...
 https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
 
-❤️ 43 likes · 🔁 9 reposts</description>
+❤️ 53 likes · 🔁 9 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreielemcwduhbna5w2w72p4j6ro4ns5stprckcctp5q5oh4ldyv44sq" medium="image" />
     </item>
     <item>
@@ -106,21 +143,8 @@ Read our story from 2014 on how Miller revolutionized the comic book and conquer
 buff.ly/nHQua5L
 https://buff.ly/nHQua5L
 
-❤️ 78 likes · 🔁 20 reposts</description>
+❤️ 100 likes · 🔁 23 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreigneobaqq32m7rrelrkvvpbw2zmjztzxkm55hqw5gct25bwfitgca" medium="image" />
-    </item>
-    <item>
-      <title>@sculptedreef.com: "Floriane" Coconut Octopus Sculpture 🐙 (Amphioctopus marginatus)</title>
-      <link>https://bsky.app/profile/sculptedreef.com/post/3n46sfmzy5s2m</link>
-      <guid isPermaLink="true">https://bsky.app/profile/sculptedreef.com/post/3n46sfmzy5s2m</guid>
-      <pubDate>Tue, 08 Dec 2026 21:33:17 +0000</pubDate>
-      <description>"Floriane" Coconut Octopus Sculpture 🐙 (Amphioctopus marginatus)
-Clay, Crystals &amp; Paint, 2026
-
-#ArtAdventCalendar
-
-❤️ 53 likes · 🔁 11 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ulsdjrbuee46yrgb37vfrz23/bafkreidk7erzpievm72hdolmux3zqa4jouhfytdkcju2uto6xls53xsgna" medium="image" />
     </item>
     <item>
       <title>@theverge.com: Apple may follow up the HomeView smart display with a robotic version that has a screen on a moveable arm. www.theverge.com/tech/1052352...</title>
@@ -130,97 +154,19 @@ Clay, Crystals &amp; Paint, 2026
       <description>Apple may follow up the HomeView smart display with a robotic version that has a screen on a moveable arm. www.theverge.com/tech/1052352...
 https://www.theverge.com/tech/1052352/apple-robot-homeview
 
-❤️ 8 likes · 🔁 1 reposts</description>
+❤️ 11 likes · 🔁 1 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreifugspaplipqz6rtvyjqwb53da7l3wsnqbxcsq2nxdqsjpcw3ijfu" medium="image" />
     </item>
     <item>
-      <title>@dynamoterror.bsky.social: Experimental sketch of Kuru kulla, giving it similar feather coverage to the fur coverage of carnivorous large mammals like dogs. The overwh</title>
-      <link>https://bsky.app/profile/dynamoterror.bsky.social/post/3n46robwe7k2r</link>
-      <guid isPermaLink="true">https://bsky.app/profile/dynamoterror.bsky.social/post/3n46robwe7k2r</guid>
-      <pubDate>Tue, 08 Dec 2026 21:20:14 +0000</pubDate>
-      <description>Experimental sketch of Kuru kulla, giving it similar feather coverage to the fur coverage of carnivorous large mammals like dogs. The overwhelming majority of dromaeosaur depictions give them bare or scaly snouts, but is this any less plausible? #paleoart #sciart #raptors #mesozoic
+      <title>@techcrunch.com: Making sense of Silicon Valley’s fears of broken web encryption</title>
+      <link>https://bsky.app/profile/techcrunch.com/post/3n46s46c65z2b</link>
+      <guid isPermaLink="true">https://bsky.app/profile/techcrunch.com/post/3n46s46c65z2b</guid>
+      <pubDate>Tue, 08 Dec 2026 21:27:59 +0000</pubDate>
+      <description>Making sense of Silicon Valley’s fears of broken web encryption
+https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 18 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wsehhhahfzb4fb7bmnyyntwk/bafkreigalk3uuo5lztxm2bzrwxea7ax5aipkkpcb2sem6lofsvw5d4navy" medium="image" />
-    </item>
-    <item>
-      <title>@gariyuu.com: Backsac and hole, what more could you ask for 💦</title>
-      <link>https://bsky.app/profile/gariyuu.com/post/3n46qyi3hds2j</link>
-      <guid isPermaLink="true">https://bsky.app/profile/gariyuu.com/post/3n46qyi3hds2j</guid>
-      <pubDate>Tue, 08 Dec 2026 21:08:02 +0000</pubDate>
-      <description>Backsac and hole, what more could you ask for 💦
-
-Old sketch from 2024!
-#gariyuureposts #furry #art #furryart #nsfw
-
-❤️ 529 likes · 🔁 103 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nhfgu24atd7m4nylvqtwgbvt/bafkreihkun2prmy3xtdimfekvcogitpbsubbmdynnydyodhlfzolhndhqa" medium="image" />
-    </item>
-    <item>
-      <title>@harkthorn.bsky.social: White pelican sketch, in ballpoint</title>
-      <link>https://bsky.app/profile/harkthorn.bsky.social/post/3n46qi3asn22m</link>
-      <guid isPermaLink="true">https://bsky.app/profile/harkthorn.bsky.social/post/3n46qi3asn22m</guid>
-      <pubDate>Tue, 08 Dec 2026 20:58:52 +0000</pubDate>
-      <description>White pelican sketch, in ballpoint
-
--3624 🎨🐡🪶 #birdArt #art
-
-❤️ 39 likes · 🔁 8 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nzmnuu7z3a3pod4lambkzj6y/bafkreigx22dsbeum5fpc4ithjhqudhcfyzz6jtqpvzej77fzsrpbdaz4sq" medium="image" />
-    </item>
-    <item>
-      <title>@swordfernstudios.bsky.social: #ArtAdventCalendar Day 8!</title>
-      <link>https://bsky.app/profile/swordfernstudios.bsky.social/post/3n46qfjlnk227</link>
-      <guid isPermaLink="true">https://bsky.app/profile/swordfernstudios.bsky.social/post/3n46qfjlnk227</guid>
-      <pubDate>Tue, 08 Dec 2026 20:57:26 +0000</pubDate>
-      <description>#ArtAdventCalendar Day 8!
-
-Bolete and Ferns
-Acrylic on canvas
-
-#floralart #botanicalart #mushroomart #sciart #nature #porcini #moss #mycology
-
-Detail shot below 👇
-
-❤️ 39 likes · 🔁 7 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yaiqvuld2tv6cxlobt2ezpdx/bafkreidn7psqft2tvgajutss4lpnonkmmago53vn2kr5n3d4cddnarfh2e" medium="image" />
-    </item>
-    <item>
-      <title>@ankemarsh.bsky.social: Nudivember 25: Limacia ornata</title>
-      <link>https://bsky.app/profile/ankemarsh.bsky.social/post/3n46qbhsg7s2e</link>
-      <guid isPermaLink="true">https://bsky.app/profile/ankemarsh.bsky.social/post/3n46qbhsg7s2e</guid>
-      <pubDate>Tue, 08 Dec 2026 20:55:10 +0000</pubDate>
-      <description>Nudivember 25: Limacia ornata 
-
-Cute baubly thing on Bryozoa 
-
-Ref photo from Brett Touzell in Australia (iNaturalist)
-
-#Nudibranches #SciArt #ArtAdventCalendar 🦑
-
-❤️ 15 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ijk2uijbwllxr2z7q3yyzily/bafkreiduifejkthpjvt2oeosb4a567lqiumxcmcyez43sch2k27gpvhlbq" medium="image" />
-    </item>
-    <item>
-      <title>@couragelearning.bsky.social: Anthony’s poison arrow frog (Epipedobates anthonyi) Watercolor pencil sketch after water added. Not sure how I didn’t faint from holding my </title>
-      <link>https://bsky.app/profile/couragelearning.bsky.social/post/3n46pqzc2r226</link>
-      <guid isPermaLink="true">https://bsky.app/profile/couragelearning.bsky.social/post/3n46pqzc2r226</guid>
-      <pubDate>Tue, 08 Dec 2026 20:45:58 +0000</pubDate>
-      <description>Anthony’s poison arrow frog (Epipedobates anthonyi) Watercolor pencil sketch after water added. Not sure how I didn’t faint from holding my breath several times in the 
-process. 😅 Next steps… maybe adding shadows &amp; ink. But first a bit of chocolate 🍫 . #SciArt #ArtAdventCalendar
-
-❤️ 30 likes · 🔁 5 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lbv3wn3bwqzlxd63pqzzmldp/bafkreiepsz7vego64idapefc2r7ntfb5veomtjesmhgln3srdydlk7spgm" medium="image" />
-    </item>
-    <item>
-      <title>@jacsciart.bsky.social: A quick sketch of an isopod hiding in a Deepstaria Jelly for day 8 of the #DeepSeaDecember art challenge, today's theme being "cozy" 🐡</title>
-      <link>https://bsky.app/profile/jacsciart.bsky.social/post/3n46poxlkic2p</link>
-      <guid isPermaLink="true">https://bsky.app/profile/jacsciart.bsky.social/post/3n46poxlkic2p</guid>
-      <pubDate>Tue, 08 Dec 2026 20:44:49 +0000</pubDate>
-      <description>A quick sketch of an isopod hiding in a Deepstaria Jelly for day 8 of the #DeepSeaDecember art challenge, today's theme being "cozy" 🐡
-
-❤️ 18 likes · 🔁 2 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i25l3h6pmr4ctgiodj43ggsk/bafkreiea5hhdmmo5afunustwq6xvlhysb64627sgv3qbfq6egm4bqiizoi" medium="image" />
+❤️ 9 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreiei6ajdkrwbwv4xpnweczjxxp72hjljz3gc3cd6cawfidljex3fje" medium="image" />
     </item>
     <item>
       <title>@theverge.com: Publishers have to submit disc orders for new PlayStation games by December 1st, 2027, but they can still launch those games next year. www.</title>
@@ -230,31 +176,8 @@ process. 😅 Next steps… maybe adding shadows &amp; ink. But first a bit of c
       <description>Publishers have to submit disc orders for new PlayStation games by December 1st, 2027, but they can still launch those games next year. www.theverge.com/games/105231...
 https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
 
-❤️ 10 likes · 🔁 1 reposts</description>
+❤️ 12 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiayvn3ewmxtytfveip2keavxqb3ta2mbvbp4pmctvhatsiftrmvri" medium="image" />
-    </item>
-    <item>
-      <title>@laurelgale.bsky.social: I think the American kestrel might just be the prettiest little raptor in the world.</title>
-      <link>https://bsky.app/profile/laurelgale.bsky.social/post/3n46oyo5ixk2v</link>
-      <guid isPermaLink="true">https://bsky.app/profile/laurelgale.bsky.social/post/3n46oyo5ixk2v</guid>
-      <pubDate>Tue, 08 Dec 2026 20:32:21 +0000</pubDate>
-      <description>I think the American kestrel might just be the prettiest little raptor in the world.
-
-#birds #nature #wildlife 🐡
-
-❤️ 125 likes · 🔁 23 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dmdml65ekzlxqggp5sgqsfl/bafkreicdvjraeuagxl47uim6ylwtewxog2z7yueegf3yqqweisow7lfzry" medium="image" />
-    </item>
-    <item>
-      <title>@stoutheartstudio.com: Day 8 for #ArtAdventCalendar is this little mouse nibbling on blackberries. This was painted digitally on a Wacom in Photoshop for a long ag</title>
-      <link>https://bsky.app/profile/stoutheartstudio.com/post/3n46orl6f222r</link>
-      <guid isPermaLink="true">https://bsky.app/profile/stoutheartstudio.com/post/3n46orl6f222r</guid>
-      <pubDate>Tue, 08 Dec 2026 20:28:23 +0000</pubDate>
-      <description>Day 8 for #ArtAdventCalendar is this little mouse nibbling on blackberries. This was painted digitally on a Wacom in Photoshop for a long ago Inktober.
-🐡 🦊 #art #DigitalArt #berries #mouse
-
-❤️ 64 likes · 🔁 20 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e3dhrmoyvrtbn2cespdkvrcy/bafkreigks37ann2sgzpy4osd6lliaephg64pwanlehkl5cskztofbqekva" medium="image" />
     </item>
     <item>
       <title>@404media.co: 404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”</title>
@@ -264,7 +187,7 @@ https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadlin
       <description>404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”
 https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/
 
-❤️ 145 likes · 🔁 50 reposts</description>
+❤️ 192 likes · 🔁 67 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiely7vf36p7on2qvrdumb4xuognkaps3upaa3fxjpaoqz5bmydu5q" medium="image" />
     </item>
     <item>
@@ -275,7 +198,7 @@ https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are
       <description>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500
 https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 40 likes · 🔁 17 reposts</description>
+❤️ 43 likes · 🔁 17 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreia6mvgyi75ghuz7ytd74p7m4nnyc2qhzsetxsg6hkecuul7zed234" medium="image" />
     </item>
     <item>
@@ -286,7 +209,7 @@ https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-t
       <description>The situation highlights some of the ongoing issues with Valve’s AI disclosure rules and demonstrates why many game publishers are effectively incentivized to stay quiet on AI use when they think they can get away with it.
 https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
 
-❤️ 78 likes · 🔁 25 reposts</description>
+❤️ 90 likes · 🔁 29 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreig6grechyc56lklyqfpvlg56kx6qlcldb4kyruc7glg4sslhvnrry" medium="image" />
     </item>
     <item>
@@ -297,7 +220,7 @@ https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-
       <description>“You look, and you could zoom in and in, and it’s just galaxies all the way down."
 https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=aud-dev&amp;utm_social-type=owned
 
-❤️ 67 likes · 🔁 14 reposts</description>
+❤️ 74 likes · 🔁 15 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wld6fad6xsm4tz4kfkoikun2/bafkreih3xuyjet5jt5cwdggv7c5kyalokee6ezq4xmmvx3z6cmmfbhir7a" medium="image" />
     </item>
     <item>
@@ -308,7 +231,7 @@ https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an
       <description>Anthropic bans use of Claude to research vulnerabilities in widely used encryption
 https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 18 likes · 🔁 6 reposts</description>
+❤️ 23 likes · 🔁 6 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreihmcrbzbt2qswovayobokq3lejwmjrsaagoiud2dgf33pledttx3u" medium="image" />
     </item>
     <item>
@@ -319,20 +242,8 @@ https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulne
       <description>Federal prosecutors allege Shuwei “Sam” Shao helped Megaspeed procure servers with Nvidia chips and coordinated their shipment to China. www.theverge.com/tech/1052234...
 https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
 
-❤️ 30 likes · 🔁 11 reposts</description>
+❤️ 35 likes · 🔁 11 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreifgttvxx4wxdnc72xm4c6mlqtfn7lp4dtn45pck7zdagwhmslsqzi" medium="image" />
-    </item>
-    <item>
-      <title>@xandredarium.bsky.social: Nami angry  at you</title>
-      <link>https://bsky.app/profile/xandredarium.bsky.social/post/3n46lwnqjbk2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/xandredarium.bsky.social/post/3n46lwnqjbk2i</guid>
-      <pubDate>Tue, 08 Dec 2026 19:37:32 +0000</pubDate>
-      <description>Nami angry  at you
-
-#onepiece #fanart
-
-❤️ 404 likes · 🔁 61 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6yjssydmvbsc2neyrlvew7id/bafkreicu2yus5nynehkb7rkhr5dsozynuy5lry5grpecmdk5pzyu3icuxe" medium="image" />
     </item>
     <item>
       <title>@theverge.com: You can now play Vampire Survivors with a Netflix subscription and a phone as your controller. www.theverge.com/games/105222...</title>
@@ -353,7 +264,7 @@ https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-stream
       <description>Special forces soldier Gannon Ken Van Dyke is the first person in the US to be indicted for insider trading on prediction markets in a landmark trial.
 https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/
 
-❤️ 210 likes · 🔁 49 reposts</description>
+❤️ 224 likes · 🔁 54 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreie6lmdyclarp4zbvksxzogwyqtcpvvwwbb6fn6jxfjxephpal7qri" medium="image" />
     </item>
     <item>
@@ -364,21 +275,8 @@ https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-st
       <description>Data center developers pledged to limit the pressure their energy and water-intensive facilities place on local infrastructure. www.theverge.com/news/1052007...
 https://www.theverge.com/news/1052007/data-center-coalition-standards
 
-❤️ 11 likes · 🔁 2 reposts</description>
+❤️ 12 likes · 🔁 3 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreif6bngeby3ds3z4onidxcp2a7zxhb3bogozyfvrud6ywxnkhzaanm" medium="image" />
-    </item>
-    <item>
-      <title>@oliviaphoebe.bsky.social: generational fatness</title>
-      <link>https://bsky.app/profile/oliviaphoebe.bsky.social/post/3n46ivgqhb22f</link>
-      <guid isPermaLink="true">https://bsky.app/profile/oliviaphoebe.bsky.social/post/3n46ivgqhb22f</guid>
-      <pubDate>Tue, 08 Dec 2026 18:43:09 +0000</pubDate>
-      <description>generational fatness
-
-#art #anthro #furry #fatfur 
-#wg #beforeandfatter
-
-❤️ 588 likes · 🔁 129 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ixueocr5bvwd5ze6xqyorqgx/bafkreifhqwtezkn2melrwyior2urc6lgpkdat6hb2clxmdxywnlz2sysgi" medium="image" />
     </item>
     <item>
       <title>@theverge.com: The company’s president is hopeful the new Congress will act. www.theverge.com/policy/10520...</title>
@@ -388,7 +286,7 @@ https://www.theverge.com/news/1052007/data-center-coalition-standards
       <description>The company’s president is hopeful the new Congress will act. www.theverge.com/policy/10520...
 https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
 
-❤️ 27 likes · 🔁 7 reposts</description>
+❤️ 29 likes · 🔁 7 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiapmbr3mv775h2jdunrlrfnpj44nlqo6bhizzcsujyakbzvq6yusa" medium="image" />
     </item>
     <item>
@@ -399,18 +297,8 @@ https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
       <description>You can now streaming GTA VI through Xbox Cloud Gaming without needing to own an Xbox. www.theverge.com/news/1052113...
 https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
 
-❤️ 25 likes · 🔁 1 reposts</description>
+❤️ 27 likes · 🔁 1 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiff3gsa5mk5jfpdf36l7fuqwkp3jzyinqddybgo4llx5i4aocsrhy" medium="image" />
-    </item>
-    <item>
-      <title>@azciam.bsky.social: Claire Redfield #residentevil #re #fanart #portrait #painting #capcom #residentevilveronica</title>
-      <link>https://bsky.app/profile/azciam.bsky.social/post/3n46fvgefy22v</link>
-      <guid isPermaLink="true">https://bsky.app/profile/azciam.bsky.social/post/3n46fvgefy22v</guid>
-      <pubDate>Tue, 08 Dec 2026 17:49:28 +0000</pubDate>
-      <description>Claire Redfield #residentevil #re #fanart #portrait #painting #capcom #residentevilveronica
-
-❤️ 527 likes · 🔁 159 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dprkmlekkua4ztoa2hbfouls/bafkreia2yr55aprhhmg2weicrygcbxubq3su3ep2ismztwybqmyvoigdma" medium="image" />
     </item>
     <item>
       <title>@wired.com: Jimmy Donaldson, better known as MrBeast, has made a very successful YouTube career out of confining people in extreme and unusual scenarios</title>
@@ -422,22 +310,8 @@ https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsu
 Clue: a lot.
 https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/
 
-❤️ 69 likes · 🔁 21 reposts</description>
+❤️ 73 likes · 🔁 23 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreiagitstm7tgefew5b7ugtnjvohfrnfdnziptmjtjv5w72tzpazntu" medium="image" />
-    </item>
-    <item>
-      <title>@zaebucca.bsky.social: Around three years ago I completed my contribution for Kanto Redrawn, the Ruin Valley. 1140x760 - 866.400 pixels - most of them obsessively </title>
-      <link>https://bsky.app/profile/zaebucca.bsky.social/post/3n46duwvolc2a</link>
-      <guid isPermaLink="true">https://bsky.app/profile/zaebucca.bsky.social/post/3n46duwvolc2a</guid>
-      <pubDate>Tue, 08 Dec 2026 17:13:25 +0000</pubDate>
-      <description>Around three years ago I completed my contribution for Kanto Redrawn, the Ruin Valley. 1140x760 - 866.400 pixels - most of them obsessively handplaced. 2 years of work.
-
-Even if, all considered, it's just madly elaborate fanart, it feels like I poured all/too much of myself into it.
-
-#pixelart #ドット絵
-
-❤️ 445 likes · 🔁 167 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5es367y7cuk6bsx27jndnhqt/bafkreieufb25owtrzmyric326jdw4yhfo5w6p2bczuxflqyeeieyoke2ku" medium="image" />
     </item>
     <item>
       <title>@wired.com: Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Googl</title>
@@ -447,7 +321,7 @@ Even if, all considered, it's just madly elaborate fanart, it feels like I poure
       <description>Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.
 https://buff.ly/SJF2zuU
 
-❤️ 14 likes · 🔁 2 reposts</description>
+❤️ 16 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreigih34n4kcspvwuheuiqa7sucjdws6mldnbvpxf77f2wrfy5q3g5u" medium="image" />
     </item>
     <item>
@@ -460,20 +334,8 @@ https://buff.ly/SJF2zuU
 Our first Pre-Obsoleted Report of promising research lapped by AI: gail.wharton.upenn.edu/research-and...
 https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/
 
-❤️ 92 likes · 🔁 7 reposts</description>
+❤️ 103 likes · 🔁 10 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidhyupsqa2mz2rya2yzopqttv3kpjlduebunprbsfskaukb22wa34" medium="image" />
-    </item>
-    <item>
-      <title>@yukioto.bsky.social: Blue Reimu 💙</title>
-      <link>https://bsky.app/profile/yukioto.bsky.social/post/3n46a237hvc2q</link>
-      <guid isPermaLink="true">https://bsky.app/profile/yukioto.bsky.social/post/3n46a237hvc2q</guid>
-      <pubDate>Tue, 08 Dec 2026 16:04:42 +0000</pubDate>
-      <description>Blue Reimu 💙
-
-#touhou #reimuhakurei #art #東方project #博麗霊夢
-
-❤️ 973 likes · 🔁 283 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:45qdsabfbf3nar6l32hp66wq/bafkreiaqecp2jphjttvehtxy5yfvkt5tvkiekldq4oygcbpplsn6y66n5q" medium="image" />
     </item>
     <item>
       <title>@404media.co: The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.</title>
@@ -483,7 +345,7 @@ https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/
       <description>The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.
 https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
 
-❤️ 46 likes · 🔁 10 reposts</description>
+❤️ 55 likes · 🔁 12 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreibayck44zbarskgydwcj2zjml6ljar237diuivmcdxetmejvrrqlm" medium="image" />
     </item>
     <item>
@@ -494,32 +356,8 @@ https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/
       <description>A park ranger called police on organizers, who were in the park to promote the decriminalization of sex work, almost immediately after they arrived.
 https://www.404media.co/slutwalk-miami-canceled/
 
-❤️ 85 likes · 🔁 35 reposts</description>
+❤️ 94 likes · 🔁 37 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreifxa5i2tfqzy2biu3j47jm56374mk2w7newqjw2xnmbbxkymmdfbq" medium="image" />
-    </item>
-    <item>
-      <title>@yuumeiart.bsky.social: I painted this over a month ago but completely forgot about post it after my dog was diagnosed with cancer. She had a massive surgery and is</title>
-      <link>https://bsky.app/profile/yuumeiart.bsky.social/post/3n4652flcjc2o</link>
-      <guid isPermaLink="true">https://bsky.app/profile/yuumeiart.bsky.social/post/3n4652flcjc2o</guid>
-      <pubDate>Tue, 08 Dec 2026 15:11:12 +0000</pubDate>
-      <description>I painted this over a month ago but completely forgot about post it after my dog was diagnosed with cancer. She had a massive surgery and is cancer free now! And after some time away from social media, I'm back!
-
-#toad #mushroom #art
-
-❤️ 616 likes · 🔁 163 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jgyjij3itvolgcp3hgnckg5b/bafkreiaid6ruqd7occxyx5pjuaiohvov4kkgpbym2odc6xhhhmbdibjn3u" medium="image" />
-    </item>
-    <item>
-      <title>@itsjarrrd.bsky.social: Dancer Ruri &amp; Nagi! 🧡🖤💎</title>
-      <link>https://bsky.app/profile/itsjarrrd.bsky.social/post/3n464gle2bk2p</link>
-      <guid isPermaLink="true">https://bsky.app/profile/itsjarrrd.bsky.social/post/3n464gle2bk2p</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:07 +0000</pubDate>
-      <description>Dancer Ruri &amp; Nagi! 🧡🖤💎
-
-#RuriRocks #瑠璃の宝石 #fanart
-
-❤️ 1028 likes · 🔁 226 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:trzjkfzlmd33d2fvyh4nkw4w/bafkreibqxmicf2w3htrqah5ei6lkq2wwcf6awr3aaewivwm5xqcmexxf6e" medium="image" />
     </item>
     <item>
       <title>@404media.co: Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.</title>
@@ -529,20 +367,8 @@ https://www.404media.co/slutwalk-miami-canceled/
       <description>Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.
 https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
 
-❤️ 115 likes · 🔁 30 reposts</description>
+❤️ 121 likes · 🔁 31 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreieo6zsmqd24ugcrawy4eo5k4giuszzfbybegc5wia2qxwa52udweu" medium="image" />
-    </item>
-    <item>
-      <title>@gokuchan.bsky.social: イラスト企画で @lustercloud.bsky.socialさんのリィメイファちゃんを描かせていただきました🏮</title>
-      <link>https://bsky.app/profile/gokuchan.bsky.social/post/3n45yih5e5k2t</link>
-      <guid isPermaLink="true">https://bsky.app/profile/gokuchan.bsky.social/post/3n45yih5e5k2t</guid>
-      <pubDate>Tue, 08 Dec 2026 13:49:34 +0000</pubDate>
-      <description>イラスト企画で @lustercloud.bsky.socialさんのリィメイファちゃんを描かせていただきました🏮
-
-[ #art #rkgk ]
-
-❤️ 343 likes · 🔁 46 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jlyc3hviyonyk3udtkhyvydc/bafkreiaix3gl67e2lry37sv5i6kt3q67pr5h3zegzlamaunmzhfulngd6e" medium="image" />
     </item>
     <item>
       <title>@404media.co: The more people interact with AI, the more they dislike it and fear for the future.</title>
@@ -552,49 +378,562 @@ https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-ar
       <description>The more people interact with AI, the more they dislike it and fear for the future.
 https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/
 
-❤️ 520 likes · 🔁 120 reposts</description>
+❤️ 547 likes · 🔁 126 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreidmrur57tgxj27fm37ep4zds64fntvl5z43o22rcevsgvm4qs5icm" medium="image" />
     </item>
     <item>
-      <title>@grays.art: Male sandhill crane</title>
-      <link>https://bsky.app/profile/grays.art/post/3n45w7bdcl227</link>
-      <guid isPermaLink="true">https://bsky.app/profile/grays.art/post/3n45w7bdcl227</guid>
-      <pubDate>Tue, 08 Dec 2026 13:08:39 +0000</pubDate>
-      <description>Male sandhill crane
-(Antigone canadensis)
+      <title>@wired.com: New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past fi</title>
+      <link>https://bsky.app/profile/wired.com/post/3n45slpucix2q</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n45slpucix2q</guid>
+      <pubDate>Tue, 08 Dec 2026 12:04:00 +0000</pubDate>
+      <description>New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.
+https://buff.ly/4PPqDL5
 
-CREW Flint Pen Strand
-Bonita Springs, Florida 3-26-26
-
-Atlantic Birding’s #BirdOfTheDay is #Reflections, Alt: #Foggy. 
-
-Reflecting on photos of 2026
-
-#ArtAdventCalendar #bestof2026 #eck #birds #wildlife #nature #threeWordGenre #art #cranes #birdsky #birding
-
-❤️ 316 likes · 🔁 49 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lqarmcw7eb6pg5veceb5wyld/bafkreib4km6mqtnqvwijmuk4a7qmlgwh5ubj6ve4rmazoqjurkzyu4x564" medium="image" />
+❤️ 1764 likes · 🔁 361 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreibfx4vludyndyezudl5melchi4apqu6ovkrlq6z33hhcf5xblzyam" medium="image" />
     </item>
     <item>
-      <title>@tujiux.bsky.social: In the Comfort of My Mother’s Shadow. 🎨</title>
-      <link>https://bsky.app/profile/tujiux.bsky.social/post/3n45upnqxvkot</link>
-      <guid isPermaLink="true">https://bsky.app/profile/tujiux.bsky.social/post/3n45upnqxvkot</guid>
-      <pubDate>Tue, 08 Dec 2026 12:42:01 +0000</pubDate>
-      <description>In the Comfort of My Mother’s Shadow. 🎨
+      <title>@wired.com: Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons</title>
+      <link>https://bsky.app/profile/wired.com/post/3n45qxwguzq2l</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n45qxwguzq2l</guid>
+      <pubDate>Tue, 08 Dec 2026 11:35:03 +0000</pubDate>
+      <description>Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.
+https://buff.ly/lyfMBpu
 
-❤️ 924 likes · 🔁 207 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6o6d57tu62mcfwejx67pv3or/bafkreigiduiqt5uypqgsn6yog36w6xy657igxumfdrnofrtehhnsm23kdm" medium="image" />
+❤️ 149 likes · 🔁 30 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreih7gyuqj3ymlgemtjhftyfeseivthpjpnr2t6syvmextxdtwhc7hy" medium="image" />
     </item>
     <item>
-      <title>@etheringtonbros.bsky.social: Our feature tutorial/artist today is this set of notes on DRAWING THE HEAD FROM BELOW by the talented</title>
-      <link>https://bsky.app/profile/etheringtonbros.bsky.social/post/3n45ucvooo222</link>
-      <guid isPermaLink="true">https://bsky.app/profile/etheringtonbros.bsky.social/post/3n45ucvooo222</guid>
-      <pubDate>Tue, 08 Dec 2026 12:34:53 +0000</pubDate>
-      <description>Our feature tutorial/artist today is this set of notes on DRAWING THE HEAD FROM BELOW by the talented 
-@miyuliart! INVALUABLE! #manga #gamedev #drawing #art #animationdev #animation #comicart #comics #gameart #anatomy #inking #illustration #illustrationart
+      <title>@wired.com: Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shor</title>
+      <link>https://bsky.app/profile/wired.com/post/3n45qxvqm2n2k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n45qxvqm2n2k</guid>
+      <pubDate>Tue, 08 Dec 2026 11:35:02 +0000</pubDate>
+      <description>Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.
+https://buff.ly/2YaJxpD
 
-❤️ 595 likes · 🔁 115 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:luv2qc3gshi5oj6dnb2obaxe/bafkreidsae2gfzkfjx5n2mkupldnkg4otm6cvgzfyefehgd2lbujsvd55a" medium="image" />
+❤️ 29 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreifwsd4hlrub5z4wwgxndfv3qtivwvlnidsxd5w3yukcf7zsbjd5iq" medium="image" />
+    </item>
+    <item>
+      <title>@wired.com: A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.</title>
+      <link>https://bsky.app/profile/wired.com/post/3n45palapyj2i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/wired.com/post/3n45palapyj2i</guid>
+      <pubDate>Tue, 08 Dec 2026 11:04:05 +0000</pubDate>
+      <description>A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.
+https://buff.ly/rElzq6E
+
+❤️ 42 likes · 🔁 6 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreibsrkw6hoba76tivjxgnmd6byotxge53kcirc6xkoitqqurmjzelq" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) &amp; seems a Vinge</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n45bs23hps25</guid>
+      <pubDate>Tue, 08 Dec 2026 07:03:20 +0000</pubDate>
+      <description>What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) &amp; seems a Vingean Singularity too (work passes beyond human comprehension: proofs we cannot understand)
+
+Math is easier with formal verification. But which fields are next?
+
+❤️ 111 likes · 🔁 11 reposts</description>
+    </item>
+    <item>
+      <title>@pogue.omg.lol: i saw this being shared on hacker news, it looked promising</title>
+      <link>https://bsky.app/profile/pogue.omg.lol/post/3n44wtamvj22f</link>
+      <guid isPermaLink="true">https://bsky.app/profile/pogue.omg.lol/post/3n44wtamvj22f</guid>
+      <pubDate>Tue, 08 Dec 2026 03:47:09 +0000</pubDate>
+      <description>i saw this being shared on hacker news, it looked promising 
+
+freehire.me
+https://freehire.me/
+
+❤️ 17 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cipv3arp27zug6ugyk7fv76o/bafkreie2gtry3wjhsdwopwy75zeyqseqx64tk3rd3atnn62lsbnjpoc5oy" medium="image" />
+    </item>
+    <item>
+      <title>@simonwillison.net: I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint supp</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h</guid>
+      <pubDate>Tue, 08 Dec 2026 01:35:51 +0000</pubDate>
+      <description>I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette www.youtube.com/watch?v=Ssea...
+https://www.youtube.com/watch?v=Sseapp4W3yk
+
+❤️ 36 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreicp4aw5zjrlegjh3u23c7yqbqv33box7uo4ur54cnuxt7vnlcahki" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n44oachdgk25</guid>
+      <pubDate>Tue, 08 Dec 2026 01:13:24 +0000</pubDate>
+      <description>I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.
+
+With some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually and compare: the-drowned-city.netlify.app
+
+❤️ 67 likes · 🔁 5 reposts</description>
+    </item>
+    <item>
+      <title>@glyph.im: just make the vendors liable for the shit the chatbots do. no new cyberpunk AI laws about machine consciousness, please. prompt injection is</title>
+      <link>https://bsky.app/profile/glyph.im/post/3n44kqvfzsxs2</link>
+      <guid isPermaLink="true">https://bsky.app/profile/glyph.im/post/3n44kqvfzsxs2</guid>
+      <pubDate>Tue, 08 Dec 2026 00:10:36 +0000</pubDate>
+      <description>just make the vendors liable for the shit the chatbots do. no new cyberpunk AI laws about machine consciousness, please. prompt injection is a problem that solves itself when a chatbot signing a contract to pay the user a billion dollars is legally binding. just enforce liability
+
+❤️ 34 likes · 🔁 48 reposts</description>
+    </item>
+    <item>
+      <title>@404media.co: The forum for the video game War Thunder is shutting down after more than a decade</title>
+      <link>https://bsky.app/profile/404media.co/post/3n44awlhgq52l</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n44awlhgq52l</guid>
+      <pubDate>Mon, 07 Dec 2026 21:15:19 +0000</pubDate>
+      <description>The forum for the video game War Thunder is shutting down after more than a decade
+https://www.404media.co/war-thunder-shutting-down/
+
+❤️ 108 likes · 🔁 15 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiaidjjokc42h7hlrpklxmaadd5pzg5vule3ia2kndpsr4atefysw4" medium="image" />
+    </item>
+    <item>
+      <title>@404media.co: Party's over at Pioneer Works, an update on the Apple Watch listening saga, and more.</title>
+      <link>https://bsky.app/profile/404media.co/post/3n43tjagtox2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/404media.co/post/3n43tjagtox2c</guid>
+      <pubDate>Mon, 07 Dec 2026 17:15:12 +0000</pubDate>
+      <description>Party's over at Pioneer Works, an update on the Apple Watch listening saga, and more.
+https://www.404media.co/do-you-hear-what-i-hear/
+
+❤️ 52 likes · 🔁 10 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreifc5mre4wnjw4amsbzoc6ux7cnmw2tqesg536fmnxtn4hjuqy4baq" medium="image" />
+    </item>
+    <item>
+      <title>@pylos.co: After the M365 cock-up last month and now with CVE-2026-145693:</title>
+      <link>https://bsky.app/profile/pylos.co/post/3n43kznctg22p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/pylos.co/post/3n43kznctg22p</guid>
+      <pubDate>Mon, 07 Dec 2026 14:43:19 +0000</pubDate>
+      <description>After the M365 cock-up last month and now with CVE-2026-145693:
+
+❤️ 34 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oaxkkzgee5ot3f4mgw7w7yai/bafkreiebt47l4a67i644fcvrkidwltcawtu3eyzbbo7qe73xx7dfg6q6pi" medium="image" />
+    </item>
+    <item>
+      <title>@keyboardturner.bsky.social: found another LLM chat/argue bot, if i report it my report goes straight into the bin because i'm on the burn list. if anyone wants to try t</title>
+      <link>https://bsky.app/profile/keyboardturner.bsky.social/post/3n43ijy76h22n</link>
+      <guid isPermaLink="true">https://bsky.app/profile/keyboardturner.bsky.social/post/3n43ijy76h22n</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:46 +0000</pubDate>
+      <description>found another LLM chat/argue bot, if i report it my report goes straight into the bin because i'm on the burn list. if anyone wants to try to jailbreak it to make it waste tokens, here it is
+
+❤️ 19 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:phvpmx5a76vy6ors6djcxjbp/bafkreigo4hmv3b3crulmobpbluqen2sxdjsv6quupdtuibjxvu6eh73nsa" medium="image" />
+    </item>
+    <item>
+      <title>@xkeeper.net: as usual, the people who are constantly in the replies going "they should just block it" have not read the post linked on the very block pag</title>
+      <link>https://bsky.app/profile/xkeeper.net/post/3n42njdbf3s27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/xkeeper.net/post/3n42njdbf3s27</guid>
+      <pubDate>Mon, 07 Dec 2026 05:55:13 +0000</pubDate>
+      <description>as usual, the people who are constantly in the replies going "they should just block it" have not read the post linked on the very block page you get, which details how claude will get a 403 and then change the user agent to get the page anyway. but, y'know, easier to make shit up
+
+❤️ 96 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gwfx4qjjq2yhjzrgr5xqcnyz/bafkreih3nl6v2ibyza7uh4rr4x4cpnh2o5donjls575ooffkknifpufjee" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around </title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:19 +0000</pubDate>
+      <description>We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths &amp; limitations of human intelligence.
+
+What would we build if we were starting from scratch in a world with both human &amp; artificial intelligence?
+
+❤️ 114 likes · 🔁 12 reposts</description>
+    </item>
+    <item>
+      <title>@anna.germnetwork.com: Want to query the atproto docs directly? @immber.bsky.social showed us all github.com/immber/mcp-a... here at #buildersretreat2026</title>
+      <link>https://bsky.app/profile/anna.germnetwork.com/post/3n426dbq2wc2m</link>
+      <guid isPermaLink="true">https://bsky.app/profile/anna.germnetwork.com/post/3n426dbq2wc2m</guid>
+      <pubDate>Mon, 07 Dec 2026 01:23:24 +0000</pubDate>
+      <description>Want to query the atproto docs directly? @immber.bsky.social showed us all github.com/immber/mcp-a... here at #buildersretreat2026
+https://github.com/immber/mcp-atproto-docs
+
+❤️ 16 likes · 🔁 3 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hg7e37e3kl5m5ra7udzyw6ta/bafkreievvtl4hvll5f74fwhgz5nhhkrnj2sy6oq74lgoax62cha4twh56m" medium="image" />
+    </item>
+    <item>
+      <title>@ramikrispin.bsky.social: Microsoft Research released Freehand, an open-source, minimalist AI agent harness built around a less-is-more philosophy: give powerful mode</title>
+      <link>https://bsky.app/profile/ramikrispin.bsky.social/post/3n3zz7pvngc2t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/ramikrispin.bsky.social/post/3n3zz7pvngc2t</guid>
+      <pubDate>Sun, 06 Dec 2026 23:51:56 +0000</pubDate>
+      <description>Microsoft Research released Freehand, an open-source, minimalist AI agent harness built around a less-is-more philosophy: give powerful models greater autonomy instead of prescribing how they should operate.
+
+🔗 github.com/microsoft/Fr...
+https://github.com/microsoft/FreeHand
+
+❤️ 12 likes · 🔁 1 reposts</description>
+    </item>
+    <item>
+      <title>@simonwillison.net: Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run </title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j</guid>
+      <pubDate>Sun, 06 Dec 2026 21:58:32 +0000</pubDate>
+      <description>Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data
+www.youtube.com/watch?v=nOL3...
+https://www.youtube.com/watch?v=nOL3aDkAjZg
+
+❤️ 42 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreibcdqj7pqak4k3bcaswaxvvkls2gowa4h442vmj2azos4sfpv7uae" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3zr3ti6rk2l</guid>
+      <pubDate>Sun, 06 Dec 2026 21:26:36 +0000</pubDate>
+      <description>I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.
+
+The idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just a thing the big chatbots do.
+
+❤️ 94 likes · 🔁 7 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreieadhfggwu2py45hjcadf4drv5fsumpilfdyzphhy3fxsei5wgjlq" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3y3qhd6x22k</guid>
+      <pubDate>Sun, 06 Dec 2026 05:31:46 +0000</pubDate>
+      <description>In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.
+
+This estimate suggests the past six months in math have been the equivalent of 25 years of human progress, or $1-$3B of mathematicians’ time. defensesindepth.bio/quantifying-...
+
+❤️ 131 likes · 🔁 18 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreig7pdwuyq6ifdm4sfqaxrgqc3h34wfwrus6f37xbgfl4arvjofhly" medium="image" />
+    </item>
+    <item>
+      <title>@simonwillison.net: Today's Datasette Advent calendar entry covers Datasette Agent!</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26</guid>
+      <pubDate>Sun, 06 Dec 2026 00:07:56 +0000</pubDate>
+      <description>Today's Datasette Advent calendar entry covers Datasette Agent!
+
+This AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts in response to your questions www.youtube.com/watch?v=K3cf...
+https://www.youtube.com/watch?v=K3cf-0cBg9A
+
+❤️ 36 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreig7ergm7rcy2emkoewii4ewhnguvbgkmj4yb7uwwhrax3r7ee42te" medium="image" />
+    </item>
+    <item>
+      <title>@simonwillison.net: The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3x24u2wn22x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3x24u2wn22x</guid>
+      <pubDate>Sat, 05 Dec 2026 19:30:14 +0000</pubDate>
+      <description>The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today
+
+❤️ 29 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreibbladnjqgghfyy72aoohzioudrttlcggsyw4xckchef6iek5vude" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: There were two separate AI discoveries announced this week, the lattice one that was overhyped &amp;  "weaknesses in some of the cryptography th</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d</guid>
+      <pubDate>Sat, 05 Dec 2026 18:07:30 +0000</pubDate>
+      <description>There were two separate AI discoveries announced this week, the lattice one that was overhyped &amp;  "weaknesses in some of the cryptography that  protects the internet" that caused the US government announcement
+
+The recommendation is to move migration to post-quantum cryptography in months, not years
+
+❤️ 59 likes · 🔁 7 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreihf6m6k5dhok5gojqhoo3kjb4si5t6pmcp56atwdutpgqhamst5gm" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d</guid>
+      <pubDate>Sat, 05 Dec 2026 17:35:02 +0000</pubDate>
+      <description>OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.
+
+Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).
+
+❤️ 132 likes · 🔁 6 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia" medium="image" />
+    </item>
+    <item>
+      <title>@davidaugust.bsky.social: I just read the phrase “email delivered AI prompt injection.”</title>
+      <link>https://bsky.app/profile/davidaugust.bsky.social/post/3n3vgbfubis2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/davidaugust.bsky.social/post/3n3vgbfubis2c</guid>
+      <pubDate>Sat, 05 Dec 2026 04:02:13 +0000</pubDate>
+      <description>I just read the phrase “email delivered AI prompt injection.”
+
+And took about 5 seconds to come up with this solid countermeasure: 
+
+STOP LETTING MACHINES READ YOUR EMAIL.
+
+Like really, don’t let a machine take action by itself based on whatever SOMEONE ELSE inputs into it.
+
+Not that complicated.
+
+❤️ 32 likes · 🔁 18 reposts</description>
+    </item>
+    <item>
+      <title>@simonwillison.net: "You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over </title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27</guid>
+      <pubDate>Sat, 05 Dec 2026 02:53:47 +0000</pubDate>
+      <description>"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale."
+
+I'm very optimistic about this pattern of personal software
+
+❤️ 160 likes · 🔁 9 reposts</description>
+    </item>
+    <item>
+      <title>@simonwillison.net: Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using We</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3vaszbzls27</guid>
+      <pubDate>Sat, 05 Dec 2026 02:24:41 +0000</pubDate>
+      <description>Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide
+
+It even supports plugins!
+
+www.youtube.com/watch?v=NbAp...
+https://www.youtube.com/watch?v=NbAp4H3FQms
+
+❤️ 32 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreias7j2x4pxkunwlfbyy4dms7tbi3x45icp5uvst45xlpdi7bx43ky" medium="image" />
+    </item>
+    <item>
+      <title>@emollick.bsky.social: Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, wit</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d</guid>
+      <pubDate>Fri, 04 Dec 2026 19:24:42 +0000</pubDate>
+      <description>Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators."
+
+❤️ 214 likes · 🔁 27 reposts</description>
+    </item>
+    <item>
+      <title>@emollick.bsky.social: Marion Tinsley, checkers</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n3spraf5rc2z</guid>
+      <pubDate>Fri, 04 Dec 2026 02:14:08 +0000</pubDate>
+      <description>Marion Tinsley, checkers
+"Psyho" Dębiak, heuristic programming.
+Lee Sedol, Go
+Ruslan Ponomariov, chess
+
+All are what I would call “John Henrys,” the last human to beat the best AI at a particular task. You can never know you are one at the time of the contest. More of them soon.
+
+❤️ 33 likes · 🔁 4 reposts</description>
+    </item>
+    <item>
+      <title>@simonwillison.net: Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-t</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3sl2htb522o</guid>
+      <pubDate>Fri, 04 Dec 2026 00:49:49 +0000</pubDate>
+      <description>Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables
+
+It starts with "uvx --pre datasette sightings.db --create --root" - no install needed simonwillison.net/2026/Dec/3/c...
+https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+
+❤️ 31 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreiaiz6e525mpq6wlfylwu5xlymfe3atwqpfccccobstfuje2x6on64" medium="image" />
+    </item>
+    <item>
+      <title>@allison-dog.online: pixelframe.design/big-city-gre...</title>
+      <link>https://bsky.app/profile/allison-dog.online/post/3n3qssntj3k2d</link>
+      <guid isPermaLink="true">https://bsky.app/profile/allison-dog.online/post/3n3qssntj3k2d</guid>
+      <pubDate>Thu, 03 Dec 2026 08:03:18 +0000</pubDate>
+      <description>pixelframe.design/big-city-gre...
+They used this, it isn't AI.
+
+AI image detectors that aren't SynthID are never accurate.
+https://pixelframe.design/big-city-greens-logo-font-generator/
+
+❤️ 12 likes · 🔁 0 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fggv6gfmjok2jy7ue63vn6jq/bafkreie74hgjj7xktybhl2lbmcpzaecr67bgssttpk5a3rgh732zyev3su" medium="image" />
+    </item>
+    <item>
+      <title>@simonwillison.net: Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automaticall</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t</guid>
+      <pubDate>Thu, 03 Dec 2026 00:26:51 +0000</pubDate>
+      <description>Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data  www.youtube.com/watch?v=gRBV...
+https://www.youtube.com/watch?v=gRBVV3mzfgA
+
+❤️ 32 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreieohuyipxvenpgyjwyc7kx4r5w3a2zc7dgbkozwmn3awqgo5warry" medium="image" />
+    </item>
+    <item>
+      <title>@maxkennerly.bsky.social: Simple tasks: object counting, following diagrams, basic reasoning, and multiple-choice trick questions answered by common sense. Complex jo</title>
+      <link>https://bsky.app/profile/maxkennerly.bsky.social/post/3n3krhplqok2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/maxkennerly.bsky.social/post/3n3krhplqok2z</guid>
+      <pubDate>Mon, 30 Nov 2026 22:23:14 +0000</pubDate>
+      <description>Simple tasks: object counting, following diagrams, basic reasoning, and multiple-choice trick questions answered by common sense. Complex jobs include a lot of simple tasks. How reliable do you think frontier models are at these? What about the lighter-weight models AI companies serve on free plans?
+
+❤️ 46 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ddvus7otnqtlh7fdooxm6qat/bafkreibtudnhkvb4egr7uoa3atlhzasbvjxhtjx3slsfufr2xpt7gp4aem" medium="image" />
+    </item>
+    <item>
+      <title>@ninaippolito.bsky.social: I’m pretty sure these videos are fake, though? At least in the sense that they aren’t depicting actual interviews.</title>
+      <link>https://bsky.app/profile/ninaippolito.bsky.social/post/3mzw4ao2f2k2l</link>
+      <guid isPermaLink="true">https://bsky.app/profile/ninaippolito.bsky.social/post/3mzw4ao2f2k2l</guid>
+      <pubDate>Mon, 09 Nov 2026 23:45:07 +0000</pubDate>
+      <description>I’m pretty sure these videos are fake, though? At least in the sense that they aren’t depicting actual interviews.
+
+It looks like the creator made this with AI avatar software from a company that offers a free trial. Screenshot below.
+
+❤️ 70 likes · 🔁 1 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n5t46y2ncmtkdhr5kdacjblf/bafkreiappgigr7jjkit5hoozvwrsm4klprnxbl3uv4nr2w22otse677jmu" medium="image" />
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: There’s a manga about Alan Turing at Tsutaya bookstore</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3mztvvor5yk2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3mztvvor5yk2y</guid>
+      <pubDate>Mon, 09 Nov 2026 02:46:17 +0000</pubDate>
+      <description>There’s a manga about Alan Turing at Tsutaya bookstore
+
+❤️ 43 likes · 🔁 6 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7chsbgw6o6oh5oiglpgc3467/bafkreicozq3l5a424q4iybfsbiksrfdkdg3t3kcpi3mlj4go3frafe6rcq" medium="image" />
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: We are building our first mobile app! 🐟</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3mztvtvvdmk2y</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3mztvtvvdmk2y</guid>
+      <pubDate>Mon, 09 Nov 2026 02:45:17 +0000</pubDate>
+      <description>We are building our first mobile app! 🐟
+
+This is a new direction for Sakana AI, and we are looking for early beta testers to help shape it before we launch.
+
+If you are in Japan 🇯🇵 and want to try something early, sign up: forms.gle/kKJNaks1ocMq... 🐡
+
+❤️ 16 likes · 🔁 1 reposts</description>
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: The AI Scientist v3 is out: The Agentic Scientist.</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3mxwc2dx6i22t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3mxwc2dx6i22t</guid>
+      <pubDate>Thu, 15 Oct 2026 14:38:34 +0000</pubDate>
+      <description>The AI Scientist v3 is out: The Agentic Scientist.
+
+github.com/SakanaAI/AI-...
+
+The Agentic Scientist is the 3rd iteration of our automated AI Scientist research system, and the shift this time is from "one agent writes a paper" to "a scaffold of parallel agents orchestrates the full research loop."
+
+❤️ 31 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7chsbgw6o6oh5oiglpgc3467/bafkreidwuy5vktyd37uoiezdlfh3cgctd7sbzyiyrldimd5b64ihwtbgem" medium="image" />
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: New Sakana AI paper: Recursive Self-Improvement through Multi-Agent Self-Supervision (MASS).</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3mxmtyj2los2z</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3mxmtyj2los2z</guid>
+      <pubDate>Sun, 11 Oct 2026 20:33:02 +0000</pubDate>
+      <description>New Sakana AI paper: Recursive Self-Improvement through Multi-Agent Self-Supervision (MASS).
+
+Blog: pub.sakana.ai/mass/
+Paper: arxiv.org/abs/2610.12176
+
+How do we keep improving AI when tasks become too complex for humans to reliably evaluate?
+
+The model eventually hits a supervision bottleneck.
+
+❤️ 67 likes · 🔁 5 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7chsbgw6o6oh5oiglpgc3467/bafkreib4ge7egfdoizowhhsby7cx5f2fcy2slkhqtsezzxsrmicungm62u" medium="image" />
+    </item>
+    <item>
+      <title>@hardmaru.bsky.social: Registration now open: From World Models to Real-World AI</title>
+      <link>https://bsky.app/profile/hardmaru.bsky.social/post/3mx3kq6snoc2v</link>
+      <guid isPermaLink="true">https://bsky.app/profile/hardmaru.bsky.social/post/3mx3kq6snoc2v</guid>
+      <pubDate>Sun, 04 Oct 2026 23:32:04 +0000</pubDate>
+      <description>Registration now open: From World Models to Real-World AI
+
+Luma: luma.com/kjf0z516
+
+Join us on October 26 in Tokyo for a symposium with Jürgen Schmidhuber, who recently joined Sakana AI as Chief Scientific Advisor.
+
+❤️ 11 likes · 🔁 2 reposts</description>
+    </item>
+    <item>
+      <title>@lawyerbrent.bsky.social: Guessing like with the LLMs there is a long pause after the prompt before video ai responds?  If so, not exactly going to pass the Turing te</title>
+      <link>https://bsky.app/profile/lawyerbrent.bsky.social/post/3mwvwamhej22w</link>
+      <guid isPermaLink="true">https://bsky.app/profile/lawyerbrent.bsky.social/post/3mwvwamhej22w</guid>
+      <pubDate>Fri, 02 Oct 2026 17:42:08 +0000</pubDate>
+      <description>Guessing like with the LLMs there is a long pause after the prompt before video ai responds?  If so, not exactly going to pass the Turing test or trick people.  Most people don’t pause for 20 seconds before responding in a conversation
+
+❤️ 15 likes · 🔁 0 reposts</description>
+    </item>
+    <item>
+      <title>@edzitron.com: Altman's standard con is obvious in retrospect: attach yourself to powerful people (yCombinator/PG, Microsoft, Ilya, Oracle), exploit them f</title>
+      <link>https://bsky.app/profile/edzitron.com/post/3mj5txal2zs2n</link>
+      <guid isPermaLink="true">https://bsky.app/profile/edzitron.com/post/3mj5txal2zs2n</guid>
+      <pubDate>Fri, 10 Apr 2026 17:29:37 +0000</pubDate>
+      <description>Altman's standard con is obvious in retrospect: attach yourself to powerful people (yCombinator/PG, Microsoft, Ilya, Oracle), exploit them for resources and credibility, then use that credibility to make rich and famous. It even worked for Dario Amodei!
+
+www.wheresyoured.at/hatersguide-...
+
+❤️ 59 likes · 🔁 7 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qc6xzgctorfsm35w6i3vdebx/bafkreihr4hor6ek3dwcqvrjp4alee7xadaifqefxm6qrmtibvuxmvtolny" medium="image" />
+    </item>
+    <item>
+      <title>@k8em0.bsky.social: Have we reached the stage of “many AIs make all bugs shallow”?</title>
+      <link>https://bsky.app/profile/k8em0.bsky.social/post/3mdnzffeygc2g</link>
+      <guid isPermaLink="true">https://bsky.app/profile/k8em0.bsky.social/post/3mdnzffeygc2g</guid>
+      <pubDate>Fri, 30 Jan 2026 19:18:31 +0000</pubDate>
+      <description>Have we reached the stage of “many AIs make all bugs shallow”?
+Great writeup on AI, open source, &amp; bug bounties by @stanislavfort.bsky.social cofounder of AISLE.
+
+“Mass adoption collapsed the median quality (“slop” killed bug bounty..) but.. raised the ceiling”
+
+www.lesswrong.com/posts/7aJwgb...
+https://www.lesswrong.com/posts/7aJwgbMEiKq5egQbd/ai-found-12-of-12-openssl-zero-days-while-curl-cancelled-its
+
+❤️ 12 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:m2xy2cgww4hvks4vu3gjufzl/bafkreihexzt6jyvwjc3xueax7mbgvvjvyytblefu7cescaa3gpbg4yhrbm" medium="image" />
+    </item>
+    <item>
+      <title>@rebane2001.bsky.social: fun writeup of a CSS to RCE vuln in Google Web Designer by Bálint Magyar</title>
+      <link>https://bsky.app/profile/rebane2001.bsky.social/post/3lxpnjk3y722i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/rebane2001.bsky.social/post/3lxpnjk3y722i</guid>
+      <pubDate>Sun, 31 Aug 2025 17:49:05 +0000</pubDate>
+      <description>fun writeup of a CSS to RCE vuln in Google Web Designer by Bálint Magyar
+balintmagyar.com/articles/goo...
+https://balintmagyar.com/articles/google-web-designer-css-injection-client-rce
+
+❤️ 16 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:bzdtu4vjo2quk2ef3ykhqtv6/bafkreian5s2ekqk2ud6fyfmngg7c724renzh6vmzm5vfebrgwv4llaieaq" medium="image" />
+    </item>
+    <item>
+      <title>@campuscodi.risky.biz: A vulnerability in the official GitHub MCP server can allow attackers to hijack GitHub AI agents and leak data or run malicious code inside </title>
+      <link>https://bsky.app/profile/campuscodi.risky.biz/post/3lq5lgk7pdk2l</link>
+      <guid isPermaLink="true">https://bsky.app/profile/campuscodi.risky.biz/post/3lq5lgk7pdk2l</guid>
+      <pubDate>Tue, 27 May 2025 11:27:20 +0000</pubDate>
+      <description>A vulnerability in the official GitHub MCP server can allow attackers to hijack GitHub AI agents and leak data or run malicious code inside private repositories
+
+Attackers only need to open a malicious issue on the targeted repositories to exploit the vulnerability.
+
+invariantlabs.ai/blog/mcp-git...
+https://invariantlabs.ai/blog/mcp-github-vulnerability
+
+❤️ 13 likes · 🔁 4 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w5dk6pygx5sdrslc5vo56h75/bafkreibuksk3anmmlbmhfntmgbneepzhicx2ewf3wco6jpo7eub7zmu7ki" medium="image" />
+    </item>
+    <item>
+      <title>@cunexttuesday.wtf: As someone with chronic pain and fatigue for decades: No. It is a text generator with zero fact checking capacity. Do not get medical advice</title>
+      <link>https://bsky.app/profile/cunexttuesday.wtf/post/3lechovsa3k2i</link>
+      <guid isPermaLink="true">https://bsky.app/profile/cunexttuesday.wtf/post/3lechovsa3k2i</guid>
+      <pubDate>Fri, 27 Dec 2024 17:01:25 +0000</pubDate>
+      <description>As someone with chronic pain and fatigue for decades: No. It is a text generator with zero fact checking capacity. Do not get medical advice from a fucking chatbot and do not exploit desperate people by offering them false hope. Stop calling it AI.
+
+❤️ 37 likes · 🔁 16 reposts</description>
+    </item>
+    <item>
+      <title>@bellingcat.com: 4chan users are sharing ways to exploit the AI-powered Bing Image Creator to create hateful content. Posts of antisemitic caricatures of Ort</title>
+      <link>https://bsky.app/profile/bellingcat.com/post/3kb3iwwrrep2t</link>
+      <guid isPermaLink="true">https://bsky.app/profile/bellingcat.com/post/3kb3iwwrrep2t</guid>
+      <pubDate>Fri, 06 Oct 2023 12:53:24 +0000</pubDate>
+      <description>4chan users are sharing ways to exploit the AI-powered Bing Image Creator to create hateful content. Posts of antisemitic caricatures of Orthodox men carrying migrants across the US border, preparing to eat a baby, and committing the 9/11 attacks have appeared online.
+https://www.bellingcat.com/news/2023/10/06/the-folly-of-dall-e-how-4chan-is-abusing-bings-new-image-model/?utm_source=bluesky
+
+❤️ 204 likes · 🔁 131 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sb54dpdfefflykmf5bcfvr7t/bafkreihsuh2orbjps7x52ixs2oxvxhsflh3kad64uatnmqass2lyuphfwm" medium="image" />
+    </item>
+    <item>
+      <title>@karpathy.bsky.social: How can you not be jealous when you copy paste a long passage of text to GPT-4, ask it to eg summarize and see tokens flowing moments later</title>
+      <link>https://bsky.app/profile/karpathy.bsky.social/post/3jwoneqcave2h</link>
+      <guid isPermaLink="true">https://bsky.app/profile/karpathy.bsky.social/post/3jwoneqcave2h</guid>
+      <pubDate>Sat, 27 May 2023 03:56:08 +0000</pubDate>
+      <description>How can you not be jealous when you copy paste a long passage of text to GPT-4, ask it to eg summarize and see tokens flowing moments later
+
+❤️ 234 likes · 🔁 5 reposts</description>
     </item>
   </channel>
 </rss>
