@@ -115,7 +115,6 @@ GLOBAL_SEARCH_QUERIES = [
     "red team tool github",
     "Nuclei template OR C2 framework",
 ]
-]
 
 MIN_LIKES_AUTHOR = 8
 MIN_LIKES_GLOBAL = 10
