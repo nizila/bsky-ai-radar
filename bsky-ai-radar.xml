@@ -4,7 +4,18 @@
     <title>Bluesky AI Viral Radar</title>
     <link>https://bsky.app</link>
     <description>Global viral AI news, algorithmic feeds, free APIs, uncensored models, tricks, security and open source from Bluesky</description>
-    <lastBuildDate>Mon, 21 Dec 2026 23:52:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:30:24 +0000</lastBuildDate>
+    <item>
+      <title>@simonwillison.net: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m</guid>
+      <pubDate>Mon, 21 Dec 2026 23:50:37 +0000</pubDate>
+      <description>My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...
+https://simonwillison.net/2026/Dec/21/claude-5-6/
+
+❤️ 33 likes · 🔁 2 reposts</description>
+      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreicy2gxrdey7gjmfvydpytlsqbkv2tuadzeuv7ms44q7tr6as273sm" medium="image" />
+    </item>
     <item>
       <title>@quantian.bsky.social: It’s also a spurious objection because there are open source Pangram style detectors which you can run on your laptop with no data leakage w</title>
       <link>https://bsky.app/profile/quantian.bsky.social/post/3n57o26krsc2f</link>
@@ -13,7 +24,7 @@
       <description>It’s also a spurious objection because there are open source Pangram style detectors which you can run on your laptop with no data leakage which also have a similar &lt;0.01% FPR.  Hell, you can train your own model for less than the cost of a semester long Pangram sub!  github.com/benjamin-rec...
 https://github.com/benjamin-recht/wizard-boxer
 
-❤️ 10 likes · 🔁 2 reposts</description>
+❤️ 22 likes · 🔁 2 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gjqmj6z7sboffvvduvqd7oam/bafkreiagym75234wtc3fep5yxaerhg3rfzicwdwfytsqjearf2m6vvavw4" medium="image" />
     </item>
     <item>
@@ -24,7 +35,7 @@ https://github.com/benjamin-recht/wizard-boxer
       <description>Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year. www.theverge.com/policy/10606...
 https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
 
-❤️ 11 likes · 🔁 2 reposts</description>
+❤️ 21 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiadaij5vpuoe5vypcw6zjsmpttakpgof4dtlavw3n4m6pl2sne6hu" medium="image" />
     </item>
     <item>
@@ -35,7 +46,7 @@ https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
       <description>The Senate renewed Section 702 of FISA in a late-night weekend vote, but even its backers say reforms are right around the corner.﻿ www.theverge.com/tech/1060653...
 https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
 
-❤️ 8 likes · 🔁 2 reposts</description>
+❤️ 12 likes · 🔁 3 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiajpvgpj4ltf2t3o33jhcfbby6r4vbmha5vdolbddjceurratr6w4" medium="image" />
     </item>
     <item>
@@ -46,7 +57,7 @@ https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed
       <description>From consciously choosing wrapping paper to gifting more mindfully, WIRED has all the tips to help you reduce your waste this holiday season.
 https://buff.ly/boJxRms
 
-❤️ 11 likes · 🔁 3 reposts</description>
+❤️ 19 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreifsqyibrou2mw76cwsx4mzzx52znaqxm4cpbfrtqtpo4gwehhirau" medium="image" />
     </item>
     <item>
@@ -56,7 +67,7 @@ https://buff.ly/boJxRms
       <pubDate>Mon, 21 Dec 2026 22:22:50 +0000</pubDate>
       <description>Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.
 
-❤️ 93 likes · 🔁 6 reposts</description>
+❤️ 172 likes · 🔁 12 reposts</description>
     </item>
     <item>
       <title>@techcrunch.com: Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it</title>
@@ -66,7 +77,7 @@ https://buff.ly/boJxRms
       <description>Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it
 https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 30 likes · 🔁 12 reposts</description>
+❤️ 35 likes · 🔁 14 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreidedg4a2sesay2q2yu7zq3atn7o6njg6vyzfxwpmxwazw74nzs4we" medium="image" />
     </item>
     <item>
@@ -77,7 +88,7 @@ https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cy
       <description>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.
 https://buff.ly/nPb7xlS
 
-❤️ 50 likes · 🔁 14 reposts</description>
+❤️ 61 likes · 🔁 15 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreihpf2k3phfei6lchs74cuyah6vu5ysiizy6257rr6ns75bydtydjq" medium="image" />
     </item>
     <item>
@@ -88,7 +99,7 @@ https://buff.ly/nPb7xlS
       <description>The latest kernel update also adds support for Snapdragon X2 laptops and Apple’s M4 and A18 Pro chips. www.theverge.com/tech/1060564...
 https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
 
-❤️ 40 likes · 🔁 3 reposts</description>
+❤️ 43 likes · 🔁 3 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreid75qghwyaig5whw7daku6chvnntves53sxmtdmeacfgxsqwiy6pi" medium="image" />
     </item>
     <item>
@@ -109,7 +120,7 @@ https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-a
       <pubDate>Mon, 21 Dec 2026 20:55:55 +0000</pubDate>
       <description>Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.
 
-❤️ 37 likes · 🔁 2 reposts</description>
+❤️ 46 likes · 🔁 2 reposts</description>
     </item>
     <item>
       <title>@theverge.com: After 110,000 orbits spanning 25 years, the Orbiter’s mission came to an end on December 7th.﻿ www.theverge.com/tech/1060449...</title>
@@ -119,7 +130,7 @@ https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-a
       <description>After 110,000 orbits spanning 25 years, the Orbiter’s mission came to an end on December 7th.﻿ www.theverge.com/tech/1060449...
 https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
 
-❤️ 22 likes · 🔁 6 reposts</description>
+❤️ 23 likes · 🔁 6 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreieo2mgp3yg4vgtbwosbjzyvxotfaegdkhzwhrkw4kunbfxvbl4pp4" medium="image" />
     </item>
     <item>
@@ -132,7 +143,7 @@ https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mis
 I have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass &amp; gears. open.substack.com/pub/oneusefu...
 https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true
 
-❤️ 101 likes · 🔁 8 reposts</description>
+❤️ 143 likes · 🔁 15 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreihhkceh5li3a5wzbig753qho5h6sy574fsi2beobd3mgzjigu6zra" medium="image" />
     </item>
     <item>
@@ -143,7 +154,7 @@ https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5
       <description>Anthropic releases new Sonnet and Opus models with enhanced 3D skills
 https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/?utm_source=dlvr.it&amp;utm_medium=bluesky
 
-❤️ 24 likes · 🔁 5 reposts</description>
+❤️ 28 likes · 🔁 5 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vtpyqvwce4x6gpa5dcizqecy/bafkreib4uy4ul7c2w6eji7igfyoh4c2pzwglcm3rqogbfp2ir5sisxe3cm" medium="image" />
     </item>
     <item>
@@ -165,7 +176,7 @@ https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5
       <description>Even as the blue tsunami of the midterm elections ushers in a new Democrat-controlled Congress, the scars from the administration’s assault on bikes and transit are likely to be felt for decades to come.
 https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
 
-❤️ 39 likes · 🔁 12 reposts</description>
+❤️ 42 likes · 🔁 12 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreiflyzraxzkqmyzvhq2b72z3fgqhyxncaz4gkmdbhp2tgm5dvu4m5q" medium="image" />
     </item>
     <item>
@@ -187,19 +198,8 @@ https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontie
       <description>At Turning Point USA's annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.
 https://buff.ly/9tdAK7n
 
-❤️ 30 likes · 🔁 13 reposts</description>
+❤️ 31 likes · 🔁 13 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreifrokcjduayahkiprf7oai3sij76xto26gnv2vpn4vz3aok2o7tne" medium="image" />
-    </item>
-    <item>
-      <title>@theverge.com: The excellent e-reader offers a seven-inch display, waterproofing, and monthslong battery life. www.theverge.com/gadgets/1060...</title>
-      <link>https://bsky.app/profile/theverge.com/post/3n574nwyc5g2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/theverge.com/post/3n574nwyc5g2i</guid>
-      <pubDate>Mon, 21 Dec 2026 18:02:00 +0000</pubDate>
-      <description>The excellent e-reader offers a seven-inch display, waterproofing, and monthslong battery life. www.theverge.com/gadgets/1060...
-https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
-
-❤️ 11 likes · 🔁 0 reposts</description>
-      <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7exlcsle4mjfhu3wnhcgizz6/bafkreic5rwcoyhh3su3rcurfvbszmm72j3jbqc2l47x5gq5a5xb4bwiz3y" medium="image" />
     </item>
     <item>
       <title>@techcrunch.com: Proton takes on Google Translate with a privacy-focused translation service</title>
@@ -221,7 +221,7 @@ https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privac
 www.404media.co/give-the-gif...
 https://www.404media.co/give-the-gift-of-independent-tech-journalism/
 
-❤️ 93 likes · 🔁 24 reposts</description>
+❤️ 102 likes · 🔁 27 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreib4ucxjtkxyoahmozmyjpbl7yy5tpoivplkbf4lcaunf55fdbfcd4" medium="image" />
     </item>
     <item>
@@ -233,7 +233,7 @@ https://www.404media.co/give-the-gift-of-independent-tech-journalism/
 
 Right now, we’re offering a huge discount on subscriptions. Thank u all! www.404media.co/gift-subscri...
 
-❤️ 65 likes · 🔁 19 reposts</description>
+❤️ 69 likes · 🔁 21 reposts</description>
     </item>
     <item>
       <title>@wired.com: Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolif</title>
@@ -243,7 +243,7 @@ Right now, we’re offering a huge discount on subscriptions. Thank u all! www.4
       <description>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
 https://buff.ly/2u2U6U7
 
-❤️ 118 likes · 🔁 41 reposts</description>
+❤️ 129 likes · 🔁 43 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreicoglpefjnahkrphafcoxpdo25zmhy7dhsenqyk573lg7ho32lod4" medium="image" />
     </item>
     <item>
@@ -254,7 +254,7 @@ https://buff.ly/2u2U6U7
       <description>Important information about your dog's evolution inside.
 https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
 
-❤️ 58 likes · 🔁 7 reposts</description>
+❤️ 60 likes · 🔁 10 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreigubqtk66uwcuco55vjkqlvc2jznl4gy4luw74prv7iclxvdvcx6m" medium="image" />
     </item>
     <item>
@@ -265,7 +265,7 @@ https://www.404media.co/years-of-flock-data-is-slated-for-deletion/
       <description>Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.
 https://buff.ly/MwxIZEN
 
-❤️ 106 likes · 🔁 22 reposts</description>
+❤️ 114 likes · 🔁 23 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreidpyrx2yjab2ibojvt2xrhp7due2rdwfs5af6ig2e3vsn5zabi7ta" medium="image" />
     </item>
     <item>
@@ -276,7 +276,7 @@ https://buff.ly/MwxIZEN
       <description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.
 https://buff.ly/jbe24Fc
 
-❤️ 167 likes · 🔁 42 reposts</description>
+❤️ 175 likes · 🔁 46 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:inz4fkbbp7ms3ixufw6xuvdi/bafkreiea4cdvjyb6h7xbtpjuoo56bmbfa6kfwsn34e4etwytjoxh3tog64" medium="image" />
     </item>
     <item>
@@ -288,7 +288,7 @@ https://buff.ly/jbe24Fc
 www.404media.co/viral-ai-age...
 https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/
 
-❤️ 179 likes · 🔁 33 reposts</description>
+❤️ 182 likes · 🔁 33 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreieo6zsmqd24ugcrawy4eo5k4giuszzfbybegc5wia2qxwa52udweu" medium="image" />
     </item>
     <item>
@@ -312,7 +312,7 @@ https://ey.com
       <description>We're sooooooooo back www.404media.co/no-one-can-h...
 https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/
 
-❤️ 455 likes · 🔁 103 reposts</description>
+❤️ 461 likes · 🔁 103 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreicrain6bptjjs6e4ku3jyo6r7qy2rqngpuaian4lbb67mhjoutbsq" medium="image" />
     </item>
     <item>
@@ -322,7 +322,7 @@ https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-anal
       <pubDate>Mon, 21 Dec 2026 03:57:42 +0000</pubDate>
       <description>One of the more unusual incident reports from OpenAI. openai.com/safety-align...
 
-❤️ 95 likes · 🔁 25 reposts</description>
+❤️ 96 likes · 🔁 25 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreias6tqxveeurtxiy6ottdwwwninyzebomeqw7macaards2lazl5ru" medium="image" />
     </item>
     <item>
@@ -356,7 +356,7 @@ https://github.com/littlebearapps/untether
       <description>People who create nonconsensual content use different AI video generators for different purposes, and they commonly use Pixverse to create videos that make female celebrities look as if they’re taking their tops off. www.404media.co/chinese-ai-v...
 https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/
 
-❤️ 80 likes · 🔁 25 reposts</description>
+❤️ 80 likes · 🔁 26 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreiem7n4ryjpo3sw72e3kotsuq7kglyggna5p4iq4w2v2e5jbmr4t7m" medium="image" />
     </item>
     <item>
@@ -367,7 +367,7 @@ https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonco
       <description>I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a &lt;datasette-lite&gt; web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-2...
 https://datasette.io/videos/day-20-datasette-lite-web-component
 
-❤️ 42 likes · 🔁 4 reposts</description>
+❤️ 43 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreibqiczmyesrshrjzjhh5uslnlsek6z55niwh32fmxhqut66fjvo3a" medium="image" />
     </item>
     <item>
@@ -378,7 +378,7 @@ https://datasette.io/videos/day-20-datasette-lite-web-component
       <description>In good news, Apple has indefinitely delayed its AI always listening features on the Apple Watch. This comes after our own tests of the features, which captured convos of strangers without them knowing. www.404media.co/apple-watch-...
 https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
 
-❤️ 598 likes · 🔁 191 reposts</description>
+❤️ 602 likes · 🔁 193 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreie7hdtyqw26xbr3updvyg45tye4p2ygxurg6gvnxtz7572skap7ve" medium="image" />
     </item>
     <item>
@@ -390,7 +390,7 @@ https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/
 
 You should expect professions with government influence (doctors, lawyers, teachers) to slow AI use &amp; require humans for doing certain types of work for better &amp; worse.
 
-❤️ 107 likes · 🔁 10 reposts</description>
+❤️ 108 likes · 🔁 10 reposts</description>
     </item>
     <item>
       <title>@404media.co: This year, we've generated all sorts of impact, like Apple delaying the rollout of its AI always listening Apple Watch features, or cities d</title>
@@ -414,7 +414,7 @@ https://www.404media.co/give-the-gift-of-independent-tech-journalism/
 - AI training without explicit permission a criminal offense.
 - All models required to be open-source.
 
-❤️ 490 likes · 🔁 37 reposts</description>
+❤️ 498 likes · 🔁 37 reposts</description>
     </item>
     <item>
       <title>@404media.co: "The original Marathon is gone."</title>
@@ -450,7 +450,7 @@ Yes, got it, thank you.
 www.404media.co/west-virgini...
 https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/
 
-❤️ 212 likes · 🔁 96 reposts</description>
+❤️ 214 likes · 🔁 96 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcepp6trx4vpe5ourxso4tjl/bafkreihgotcxlbarf3celaz7bmd7hatruurhb76hnc7qplwmsjv7jga6lm" medium="image" />
     </item>
     <item>
@@ -613,18 +613,6 @@ https://datasette.io/videos/day-15-fly-sprites
 
 ❤️ 46 likes · 🔁 4 reposts</description>
       <media:content url="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kft6lu4trxowqmter2b6vg6z/bafkreifl3vlkmuuamga36cg5smxzgm32g7g4go4s4qz5tmynumjpz3wmbm" medium="image" />
-    </item>
-    <item>
-      <title>@yetanotheruseless.com: molonlab.ai/weights/torr...</title>
-      <link>https://bsky.app/profile/yetanotheruseless.com/post/3n4qbwjz6k22j</link>
-      <guid isPermaLink="true">https://bsky.app/profile/yetanotheruseless.com/post/3n4qbwjz6k22j</guid>
-      <pubDate>Tue, 15 Dec 2026 20:26:26 +0000</pubDate>
-      <description>molonlab.ai/weights/torr...
-
-Good luck with that, congress
-https://molonlab.ai/weights/torrents/
-
-❤️ 14 likes · 🔁 1 reposts</description>
     </item>
     <item>
       <title>@hardmaru.bsky.social: Sakana AI’s core vision is evolution and collective intelligence.</title>
@@ -899,6 +887,16 @@ https://www.bellingcat.com/news/2023/10/06/the-folly-of-dall-e-how-4chan-is-abus
       <description>Surprised (and jealous) that there are people who haven’t seen The White Lotus
 
 ❤️ 39 likes · 🔁 1 reposts</description>
+    </item>
+    <item>
+      <title>@karpathy.bsky.social: “1/4 gen z want to be an influencer”</title>
+      <link>https://bsky.app/profile/karpathy.bsky.social/post/3judd2f62my2u</link>
+      <guid isPermaLink="true">https://bsky.app/profile/karpathy.bsky.social/post/3judd2f62my2u</guid>
+      <pubDate>Thu, 27 Apr 2023 05:01:43 +0000</pubDate>
+      <description>“1/4 gen z want to be an influencer”
+Lol plot twist
+
+❤️ 25 likes · 🔁 1 reposts</description>
     </item>
   </channel>
 </rss>
